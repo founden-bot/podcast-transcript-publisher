@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>$title | Transcript</title>
+<style>
+:root { color-scheme:light; --ink:#191919; --quiet:#565656; --rule:#dedede; --soft:#f4f4f4; --space:1rem; --radius:.8rem }
+* { box-sizing:border-box }
+body { margin:auto; max-width:49rem; padding:0 var(--space) 5rem; color:var(--ink); background:white; font:1rem/1.6 system-ui,sans-serif; overflow-wrap:anywhere }
+a { color:inherit; text-underline-offset:.2em }
+header { padding:2rem .75rem .5rem }
+h1 { margin:.25rem 0 1rem; font-size:clamp(1.7rem,5vw,2.4rem); line-height:1.16; letter-spacing:-.04em }
+h2 { line-height:1.2; margin-top:0 }
+p { margin:.35rem 0 }
+.kicker, .note, #count, #hint { color:var(--quiet) }
+.kicker { font-weight:600; letter-spacing:.06em; font-size:.875rem; text-transform:uppercase }
+.next { display:flex; flex-wrap:wrap; gap:.3rem 1rem; margin-top:.75rem; font-weight:550 }
+footer { margin:2rem .75rem; font-weight:600 }
+[hidden] { display:none }
+.player { background:white; padding:.75rem; position:sticky; top:0; z-index:1; border-bottom:1px solid var(--rule) }
+audio { width:100%; display:block }
+.tools { margin-top:.65rem; display:flex; flex-wrap:wrap; gap:.625rem; align-items:center }
+button,input { font:inherit; color:inherit; padding:.45rem .8rem; border-radius:var(--radius); background:white; border:1px solid var(--rule) }
+button { cursor:pointer; font-weight:550 }
+input { flex:1 1 11rem; min-width:0; width:100%; border-color:#aaa }
+:focus-visible { outline:2px solid currentColor; outline-offset:3px }
+button:hover,section:hover { background:var(--soft) }
+section,aside { border-radius:var(--radius); padding:.85rem .75rem }
+main,section,aside { scroll-margin-top:var(--offset,12rem) }
+section { margin:.5rem 0 }
+section a { display:inline-block; min-width:4.2rem; font-variant-numeric:tabular-nums; color:var(--quiet); margin-inline-end:.6rem }
+cite { font-style:normal; font-weight:650 }
+section:target:not([aria-current]) { outline:1px solid var(--rule) }
+section[aria-current] { background:#eee; box-shadow:inset 3px 0 var(--ink) }
+section p { font-size:1.08rem; margin:.3rem 0 0 }
+aside { border:1px solid var(--rule); margin:.6rem 0 }
+aside p { margin:.75rem 0 }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; padding:.8rem; border-radius:var(--radius); background:var(--soft); font-size:.9rem }
+@media (max-height:430px) { .player { position:static } }
+@media print { .player,header .next,aside { display:none } section { break-inside:avoid } }
+</style>
+</head>
+<body>
+<header>
+<div class="kicker">Transcript · $duration</div>
+<h1>$title</h1>
+$intro
+</header>
+<div class="player">
+<audio controls preload="metadata" aria-label="Episode audio" src="$audio"></audio>
+<div class="tools" hidden>
+<input type="search" aria-label="Filter by words or speaker" placeholder="Find words or a speaker">
+<button id="clear" hidden>Clear</button>
+<output id="count" aria-live="polite"></output>
+</div>
+<p id="hint">Select a time to find the passage.</p>
+</div>
+$how
+<main aria-label="Transcript">
+$sections
+</main>
+$footer
+<script>
+const player = document.querySelector("audio");
+const bar = document.querySelector(".player");
+const tools = document.querySelector(".tools");
+const search = tools.querySelector("input");
+const clear = document.getElementById("clear");
+const hint = document.getElementById("hint");
+const count = document.getElementById("count");
+const how = document.getElementById("how");
+const rows = Array.from(document.querySelectorAll("main section"));
+const words = rows.map(row => row.textContent.toLowerCase());
+let current, pending = null, chosen = null;
+tools.hidden = false;
+if (how) how.hidden = true;
+function offset() {
+  const sticky = getComputedStyle(bar).position === "sticky";
+  document.body.style.setProperty("--offset", (sticky ? bar.offsetHeight + 8 : 8) + "px");
+}
+new ResizeObserver(offset).observe(bar);
+offset();
+function filter() {
+  const q = search.value.trim().toLowerCase();
+  let n = 0;
+  rows.forEach((row,i) => {
+    row.hidden = !words[i].includes(q);
+    if (!row.hidden) n++;
+  });
+  clear.hidden = !search.value;
+  count.textContent = n + " of $count";
+  if (how && q) how.hidden = true;
+}
+search.addEventListener("input", () => { filter(); offset(); document.querySelector("main").scrollIntoView(); });
+clear.onclick = () => { search.value = ""; filter(); search.focus(); (current || rows[0]).scrollIntoView(); };
+filter();
+function mark(row) {
+  if (current === row) return;
+  if (current) current.removeAttribute("aria-current");
+  current = row;
+  if (row) row.setAttribute("aria-current","true");
+}
+function seek() {
+  if (pending === null || !player.readyState) return;
+  player.currentTime = pending;
+  pending = null;
+}
+player.addEventListener("loadedmetadata", seek);
+player.addEventListener("timeupdate", () => {
+  if (pending !== null || player.paused) return;
+  if (chosen && player.currentTime >= Number(chosen.dataset.second) &&
+      player.currentTime < Number(chosen.dataset.second) + 1) return;
+  chosen = null;
+  let last;
+  for (const row of rows) {
+    if (Number(row.dataset.second) > player.currentTime) break;
+    last = row;
+  }
+  mark(last);
+});
+function openLink(play) {
+  const target = document.getElementById(location.hash.slice(1));
+  if (how) how.hidden = target !== how;
+  if (target === how && how) {
+    how.scrollIntoView();
+    return;
+  }
+  if (!target || !target.matches("main section")) return;
+  if (target.hidden) { search.value = ""; filter(); offset(); }
+  mark(target);
+  chosen = target;
+  pending = Number(target.dataset.second);
+  seek();
+  target.scrollIntoView();
+  if (play) player.play().catch(() => { if (!player.error) hint.textContent = "Press play to hear this line."; });
+}
+document.addEventListener("click", ev => {
+  const link = ev.target.closest("a");
+  if (!link || !link.getAttribute("href").startsWith("#") || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+  ev.preventDefault();
+  if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+  openLink(true);
+});
+window.addEventListener("hashchange", () => openLink(false));
+hint.textContent = "Play from a time or copy its link to share that passage.";
+function unavailable() { hint.textContent = "The audio host could not play this file. You can still read and search the transcript."; }
+player.addEventListener("error", unavailable);
+if (player.error) unavailable();
+openLink(false);
+</script>
+</body>
+</html>

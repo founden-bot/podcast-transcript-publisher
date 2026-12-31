@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>The Importance of Being Earnest · Act 2 | Transcript</title>
+<style>
+:root { color-scheme:light; --ink:#191919; --quiet:#565656; --rule:#dedede; --soft:#f4f4f4; --space:1rem; --radius:.8rem }
+* { box-sizing:border-box }
+body { margin:auto; max-width:49rem; padding:0 var(--space) 5rem; color:var(--ink); background:white; font:1rem/1.6 system-ui,sans-serif; overflow-wrap:anywhere }
+a { color:inherit; text-underline-offset:.2em }
+header { padding:2rem .75rem .5rem }
+h1 { margin:.25rem 0 1rem; font-size:clamp(1.7rem,5vw,2.4rem); line-height:1.16; letter-spacing:-.04em }
+h2 { line-height:1.2; margin-top:0 }
+p { margin:.35rem 0 }
+.kicker, .note, #count, #hint { color:var(--quiet) }
+.kicker { font-weight:600; letter-spacing:.06em; font-size:.875rem; text-transform:uppercase }
+.next { display:flex; flex-wrap:wrap; gap:.3rem 1rem; margin-top:.75rem; font-weight:550 }
+footer { margin:2rem .75rem; font-weight:600 }
+[hidden] { display:none }
+.player { background:white; padding:.75rem; position:sticky; top:0; z-index:1; border-bottom:1px solid var(--rule) }
+audio { width:100%; display:block }
+.tools { margin-top:.65rem; display:flex; flex-wrap:wrap; gap:.625rem; align-items:center }
+button,input { font:inherit; color:inherit; padding:.45rem .8rem; border-radius:var(--radius); background:white; border:1px solid var(--rule) }
+button { cursor:pointer; font-weight:550 }
+input { flex:1 1 11rem; min-width:0; width:100%; border-color:#aaa }
+:focus-visible { outline:2px solid currentColor; outline-offset:3px }
+button:hover,section:hover { background:var(--soft) }
+section,aside { border-radius:var(--radius); padding:.85rem .75rem }
+main,section,aside { scroll-margin-top:var(--offset,12rem) }
+section { margin:.5rem 0 }
+section a { display:inline-block; min-width:4.2rem; font-variant-numeric:tabular-nums; color:var(--quiet); margin-inline-end:.6rem }
+cite { font-style:normal; font-weight:650 }
+section:target:not([aria-current]) { outline:1px solid var(--rule) }
+section[aria-current] { background:#eee; box-shadow:inset 3px 0 var(--ink) }
+section p { font-size:1.08rem; margin:.3rem 0 0 }
+aside { border:1px solid var(--rule); margin:.6rem 0 }
+aside p { margin:.75rem 0 }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; padding:.8rem; border-radius:var(--radius); background:var(--soft); font-size:.9rem }
+@media (max-height:430px) { .player { position:static } }
+@media print { .player,header .next,aside { display:none } section { break-inside:avoid } }
+</style>
+</head>
+<body>
+<header>
+<div class="kicker">Transcript · 53:03</div>
+<h1>The Importance of Being Earnest · Act 2</h1>
+<p class="note">LibriVox · Prepared example with roles from the script. Try <a href="#t-3159">the last muffin at 52:39</a>.</p><p class="next"><a href="#how">How to publish</a> <a href="https://suprsonic.ai/get-api-key?starter=transcript&amp;utm_source=github&amp;utm_medium=example&amp;utm_campaign=podcast_publisher">Get an API key</a> <a href="https://suprsonic.ai/plans?utm_source=github&amp;utm_medium=example&amp;utm_campaign=podcast_publisher#suprsonic-packs-heading">Credit packs</a></p>
+</header>
+<div class="player">
+<audio controls preload="metadata" aria-label="Episode audio" src="https://www.archive.org/download/importanceofbeingearnest_1205_librivox/importanceofbeingearnest_2_wilde_64kb.mp3"></audio>
+<div class="tools" hidden>
+<input type="search" aria-label="Filter by words or speaker" placeholder="Find words or a speaker">
+<button id="clear" hidden>Clear</button>
+<output id="count" aria-live="polite"></output>
+</div>
+<p id="hint">Select a time to find the passage.</p>
+</div>
+<aside id="how">
+<h2>Publish an episode</h2>
+<p>This is Act 2 of Oscar Wilde’s <i>The Importance of Being Earnest</i>, LibriVox version 3. We aligned the public-domain script to the recording locally and passed those turns through an isolated copy of Suprsonic’s transcription API. The role names come from the script. This example tests publishing and playback. A fresh transcription will have different timings and speaker numbers.</p>
+<p>The Python example on GitHub creates this page without a key. The <code>transcribe</code> command sends your public MP3 to Suprsonic. Check the speaker numbers in the saved draft against the recording before assigning names.</p>
+<pre>git clone https://github.com/founden-bot/podcast-transcript-publisher.git
+cd podcast-transcript-publisher
+python3 publish.py demo sample.html</pre>
+<p>For a weekly show, estimate the season first. With a key, this command prices 20 episodes of 3,184 seconds each without sending audio.</p>
+<pre>python3 publish.py quote 3184 --count 20</pre>
+<p><a href="https://suprsonic.ai/compare/podcast-transcript-api?utm_source=github&amp;utm_medium=example&amp;utm_campaign=podcast_publisher">Try your episode on Suprsonic</a></p>
+</aside>
+
+<main aria-label="Transcript">
+<section id="t-0" data-second="0"><a href="#t-0"><time datetime="PT0S">0:00</time></a> <cite>Narrator</cite><p dir="auto">Act two of The Importance of Being Earnest by Oscar Wilde. This is a LibriVox recording. All LibriVox recordings are in the public domain. For more information or to volunteer, please visit LibriVox dot org. Second act. Scene. Garden at the Manor House. A flight of grey stone steps leads up to the house. The garden, an old-fashioned one, full of roses. Time of year, July. Basket chairs, and a table covered with books, are set under a large yew-tree.</p></section>
+<section id="t-36" data-second="36"><a href="#t-36"><time datetime="PT36S">0:36</time></a> <cite>Narrator</cite><p dir="auto">Miss Prism discovered seated at the table. Cecily is at the back watering flowers.</p></section>
+<section id="t-42" data-second="42"><a href="#t-42"><time datetime="PT42S">0:42</time></a> <cite>Miss Prism</cite><p dir="auto">Cecily, Cecily! Surely such a utilitarian occupation as the watering of flowers is rather Moulton’s duty than yours? Especially at a moment when intellectual pleasures await you. Your German grammar is on the table. Pray open it at page fifteen. We will repeat yesterday’s lesson.</p></section>
+<section id="t-66" data-second="66"><a href="#t-66"><time datetime="PT66S">1:06</time></a> <cite>Narrator</cite><p dir="auto">Coming over very slowly.</p></section>
+<section id="t-69" data-second="69"><a href="#t-69"><time datetime="PT69S">1:09</time></a> <cite>Cecily</cite><p dir="auto">But I don’t like German. It isn’t at all a becoming language. I know perfectly well that I look quite plain after my German lesson.</p></section>
+<section id="t-77" data-second="77"><a href="#t-77"><time datetime="PT77S">1:17</time></a> <cite>Miss Prism</cite><p dir="auto">Child, you know how anxious your guardian is that you should improve yourself in every way. He laid particular stress on your German, as he was leaving for town yesterday. Indeed, he always lays stress on your German when he is leaving for town.</p></section>
+<section id="t-94" data-second="94"><a href="#t-94"><time datetime="PT94S">1:34</time></a> <cite>Cecily</cite><p dir="auto">Dear Uncle Jack is so very serious! Sometimes he is so serious that I think he cannot be quite well.</p></section>
+<section id="t-101" data-second="101"><a href="#t-101"><time datetime="PT101S">1:41</time></a> <cite>Narrator</cite><p dir="auto">Drawing herself up.</p></section>
+<section id="t-102" data-second="102"><a href="#t-102"><time datetime="PT102S">1:42</time></a> <cite>Miss Prism</cite><p dir="auto">Your guardian enjoys the best of health, and his gravity of demeanour is especially to be commended in one so comparatively young as he is. I know no one who has a higher sense of duty and responsibility.</p></section>
+<section id="t-116" data-second="116"><a href="#t-116"><time datetime="PT116S">1:56</time></a> <cite>Cecily</cite><p dir="auto">I suppose that is why he often looks a little bored when we three are together.</p></section>
+<section id="t-122" data-second="122"><a href="#t-122"><time datetime="PT122S">2:02</time></a> <cite>Miss Prism</cite><p dir="auto">Cecily! I am surprised at you. Mr. Worthing has many troubles in his life. Idle merriment and triviality would be out of place in his conversation. You must remember his constant anxiety about that unfortunate young man his brother.</p></section>
+<section id="t-139" data-second="139"><a href="#t-139"><time datetime="PT139S">2:19</time></a> <cite>Cecily</cite><p dir="auto">I wish Uncle Jack would allow that unfortunate young man, his brother, to come down here sometimes. We might have a good influence over him, Miss Prism. I am sure you certainly would. You know German, and geology, and things of that kind influence a man very much.</p></section>
+<section id="t-156" data-second="156"><a href="#t-156"><time datetime="PT156S">2:36</time></a> <cite>Narrator</cite><p dir="auto">Cecily begins to write in her diary. Shaking her head.</p></section>
+<section id="t-161" data-second="161"><a href="#t-161"><time datetime="PT161S">2:41</time></a> <cite>Miss Prism</cite><p dir="auto">I do not think that even I could produce any effect on a character that according to his own brother’s admission is irretrievably weak and vacillating. Indeed I am not sure that I would desire to reclaim him. I am not in favour of this modern mania for turning bad people into good people at a moment’s notice. As a man sows so let him reap. You must put away your diary, Cecily. I really don’t see why you should keep a diary at all.</p></section>
+<section id="t-192" data-second="192"><a href="#t-192"><time datetime="PT192S">3:12</time></a> <cite>Cecily</cite><p dir="auto">I keep a diary in order to enter the wonderful secrets of my life. If I didn’t write them down, I should probably forget all about them.</p></section>
+<section id="t-201" data-second="201"><a href="#t-201"><time datetime="PT201S">3:21</time></a> <cite>Miss Prism</cite><p dir="auto">Memory, my dear Cecily, is the diary that we all carry about with us.</p></section>
+<section id="t-206" data-second="206"><a href="#t-206"><time datetime="PT206S">3:26</time></a> <cite>Cecily</cite><p dir="auto">Yes, but it usually chronicles the things that have never happened, and couldn’t possibly have happened. I believe that Memory is responsible for nearly all the three-volume novels that Mudie sends us.</p></section>
+<section id="t-217" data-second="217"><a href="#t-217"><time datetime="PT217S">3:37</time></a> <cite>Miss Prism</cite><p dir="auto">Do not speak slightingly of the three-volume novel, Cecily. I wrote one myself in earlier days.</p></section>
+<section id="t-224" data-second="224"><a href="#t-224"><time datetime="PT224S">3:44</time></a> <cite>Cecily</cite><p dir="auto">Did you really, Miss Prism? How wonderfully clever you are! I hope it did not end happily? I don’t like novels that end happily. They depress me so much.</p></section>
+<section id="t-235" data-second="235"><a href="#t-235"><time datetime="PT235S">3:55</time></a> <cite>Miss Prism</cite><p dir="auto">The good ended happily, and the bad unhappily. That is what Fiction means.</p></section>
+<section id="t-242" data-second="242"><a href="#t-242"><time datetime="PT242S">4:02</time></a> <cite>Cecily</cite><p dir="auto">I suppose so. But it seems very unfair. And was your novel ever published?</p></section>
+<section id="t-248" data-second="248"><a href="#t-248"><time datetime="PT248S">4:08</time></a> <cite>Miss Prism</cite><p dir="auto">Alas! no. The manuscript unfortunately was abandoned.</p></section>
+<section id="t-254" data-second="254"><a href="#t-254"><time datetime="PT254S">4:14</time></a> <cite>Narrator</cite><p dir="auto">Cecily starts.</p></section>
+<section id="t-256" data-second="256"><a href="#t-256"><time datetime="PT256S">4:16</time></a> <cite>Miss Prism</cite><p dir="auto">I use the word in the sense of lost or mislaid. To your work, child, these speculations are profitless.</p></section>
+<section id="t-264" data-second="264"><a href="#t-264"><time datetime="PT264S">4:24</time></a> <cite>Narrator</cite><p dir="auto">Smiling.</p></section>
+<section id="t-265" data-second="265"><a href="#t-265"><time datetime="PT265S">4:25</time></a> <cite>Cecily</cite><p dir="auto">But I see dear Dr. Chasuble coming up through the garden.</p></section>
+<section id="t-269" data-second="269"><a href="#t-269"><time datetime="PT269S">4:29</time></a> <cite>Narrator</cite><p dir="auto">Rising and advancing.</p></section>
+<section id="t-271" data-second="271"><a href="#t-271"><time datetime="PT271S">4:31</time></a> <cite>Miss Prism</cite><p dir="auto">Dr. Chasuble! This is indeed a pleasure.</p></section>
+<section id="t-276" data-second="276"><a href="#t-276"><time datetime="PT276S">4:36</time></a> <cite>Narrator</cite><p dir="auto">Enter Canon Chasuble.</p></section>
+<section id="t-278" data-second="278"><a href="#t-278"><time datetime="PT278S">4:38</time></a> <cite>Chasuble</cite><p dir="auto">And how are we this morning? Miss Prism, you are, I trust, well?</p></section>
+<section id="t-285" data-second="285"><a href="#t-285"><time datetime="PT285S">4:45</time></a> <cite>Cecily</cite><p dir="auto">Miss Prism has just been complaining of a slight headache. I think it would do her so much good to have a short stroll with you in the Park, Dr. Chasuble.</p></section>
+<section id="t-294" data-second="294"><a href="#t-294"><time datetime="PT294S">4:54</time></a> <cite>Miss Prism</cite><p dir="auto">Cecily, I have not mentioned anything about a headache.</p></section>
+<section id="t-298" data-second="298"><a href="#t-298"><time datetime="PT298S">4:58</time></a> <cite>Cecily</cite><p dir="auto">No, dear Miss Prism, I know that, but I felt instinctively that you had a headache. Indeed I was thinking about that, and not about my German lesson, when the Rector came in.</p></section>
+<section id="t-308" data-second="308"><a href="#t-308"><time datetime="PT308S">5:08</time></a> <cite>Chasuble</cite><p dir="auto">I hope, Cecily, you are not inattentive.</p></section>
+<section id="t-312" data-second="312"><a href="#t-312"><time datetime="PT312S">5:12</time></a> <cite>Cecily</cite><p dir="auto">Oh, I am afraid I am.</p></section>
+<section id="t-314" data-second="314"><a href="#t-314"><time datetime="PT314S">5:14</time></a> <cite>Chasuble</cite><p dir="auto">That is strange. Were I fortunate enough to be Miss Prism’s pupil, I would hang upon her lips.</p></section>
+<section id="t-324" data-second="324"><a href="#t-324"><time datetime="PT324S">5:24</time></a> <cite>Narrator</cite><p dir="auto">Miss Prism glares.</p></section>
+<section id="t-326" data-second="326"><a href="#t-326"><time datetime="PT326S">5:26</time></a> <cite>Chasuble</cite><p dir="auto">I spoke metaphorically., My metaphor was drawn from bees. Ahem! Mr. Worthing, I suppose, has not returned from town yet?</p></section>
+<section id="t-338" data-second="338"><a href="#t-338"><time datetime="PT338S">5:38</time></a> <cite>Miss Prism</cite><p dir="auto">We do not expect him till Monday afternoon.</p></section>
+<section id="t-341" data-second="341"><a href="#t-341"><time datetime="PT341S">5:41</time></a> <cite>Chasuble</cite><p dir="auto">Ah yes, he usually likes to spend his Sunday in London. He is not one of those whose sole aim is enjoyment, as, by all accounts, that unfortunate young man his brother seems to be. But I must not disturb Egeria and her pupil any longer.</p></section>
+<section id="t-362" data-second="362"><a href="#t-362"><time datetime="PT362S">6:02</time></a> <cite>Miss Prism</cite><p dir="auto">Egeria? My name is Lætitia, Doctor.</p></section>
+<section id="t-366" data-second="366"><a href="#t-366"><time datetime="PT366S">6:06</time></a> <cite>Narrator</cite><p dir="auto">Bowing.</p></section>
+<section id="t-367" data-second="367"><a href="#t-367"><time datetime="PT367S">6:07</time></a> <cite>Chasuble</cite><p dir="auto">A classical allusion merely, drawn from the Pagan authors. I shall see you both no doubt at Evensong?</p></section>
+<section id="t-377" data-second="377"><a href="#t-377"><time datetime="PT377S">6:17</time></a> <cite>Miss Prism</cite><p dir="auto">I think, dear Doctor, I will have a stroll with you. I find I have a headache after all, and a walk might do it good.</p></section>
+<section id="t-387" data-second="387"><a href="#t-387"><time datetime="PT387S">6:27</time></a> <cite>Chasuble</cite><p dir="auto">With pleasure, Miss Prism, with pleasure. We might go as far as the schools and back.</p></section>
+<section id="t-394" data-second="394"><a href="#t-394"><time datetime="PT394S">6:34</time></a> <cite>Miss Prism</cite><p dir="auto">That would be delightful. Cecily, you will read your Political Economy in my absence. The chapter on the Fall of the Rupee you may omit. It is somewhat too sensational. Even these metallic problems have their melodramatic side.</p></section>
+<section id="t-412" data-second="412"><a href="#t-412"><time datetime="PT412S">6:52</time></a> <cite>Narrator</cite><p dir="auto">Goes down the garden with Dr. Chasuble. Picks up books and throws them back on table.</p></section>
+<section id="t-418" data-second="418"><a href="#t-418"><time datetime="PT418S">6:58</time></a> <cite>Cecily</cite><p dir="auto">Horrid Political Economy! Horrid Geography! Horrid, horrid German!</p></section>
+<section id="t-424" data-second="424"><a href="#t-424"><time datetime="PT424S">7:04</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman with a card on a salver.</p></section>
+<section id="t-427" data-second="427"><a href="#t-427"><time datetime="PT427S">7:07</time></a> <cite>Merriman</cite><p dir="auto">Mr. Ernest Worthing has just driven over from the station. He has brought his luggage with him.</p></section>
+<section id="t-433" data-second="433"><a href="#t-433"><time datetime="PT433S">7:13</time></a> <cite>Narrator</cite><p dir="auto">Takes the card and reads it.</p></section>
+<section id="t-435" data-second="435"><a href="#t-435"><time datetime="PT435S">7:15</time></a> <cite>Cecily</cite><p dir="auto">‘Mr. Ernest Worthing, B. 4, The Albany, W.’ Uncle Jack’s brother! Did you tell him Mr. Worthing was in town?</p></section>
+<section id="t-445" data-second="445"><a href="#t-445"><time datetime="PT445S">7:25</time></a> <cite>Merriman</cite><p dir="auto">Yes, Miss. He seemed very much disappointed. I mentioned that you and Miss Prism were in the garden. He said he was anxious to speak to you privately for a moment.</p></section>
+<section id="t-456" data-second="456"><a href="#t-456"><time datetime="PT456S">7:36</time></a> <cite>Cecily</cite><p dir="auto">Ask Mr. Ernest Worthing to come here. I suppose you had better talk to the housekeeper about a room for him.</p></section>
+<section id="t-462" data-second="462"><a href="#t-462"><time datetime="PT462S">7:42</time></a> <cite>Merriman</cite><p dir="auto">Yes, Miss.</p></section>
+<section id="t-463" data-second="463"><a href="#t-463"><time datetime="PT463S">7:43</time></a> <cite>Narrator</cite><p dir="auto">Merriman goes off.</p></section>
+<section id="t-464" data-second="464"><a href="#t-464"><time datetime="PT464S">7:44</time></a> <cite>Cecily</cite><p dir="auto">I have never met any really wicked person before. I feel rather frightened. I am so afraid he will look just like every one else.</p></section>
+<section id="t-474" data-second="474"><a href="#t-474"><time datetime="PT474S">7:54</time></a> <cite>Narrator</cite><p dir="auto">Enter Algernon, very gay and debonnair.</p></section>
+<section id="t-477" data-second="477"><a href="#t-477"><time datetime="PT477S">7:57</time></a> <cite>Cecily</cite><p dir="auto">He does!</p></section>
+<section id="t-478" data-second="478"><a href="#t-478"><time datetime="PT478S">7:58</time></a> <cite>Narrator</cite><p dir="auto">Raising his hat.</p></section>
+<section id="t-480" data-second="480"><a href="#t-480"><time datetime="PT480S">8:00</time></a> <cite>Algernon</cite><p dir="auto">You are my little cousin Cecily, I’m sure.</p></section>
+<section id="t-483" data-second="483"><a href="#t-483"><time datetime="PT483S">8:03</time></a> <cite>Cecily</cite><p dir="auto">You are under some strange mistake. I am not little. In fact, I believe I am more than usually tall for my age.</p></section>
+<section id="t-491" data-second="491"><a href="#t-491"><time datetime="PT491S">8:11</time></a> <cite>Narrator</cite><p dir="auto">Algernon is rather taken aback.</p></section>
+<section id="t-493" data-second="493"><a href="#t-493"><time datetime="PT493S">8:13</time></a> <cite>Cecily</cite><p dir="auto">But I am your cousin Cecily. You, I see from your card, are Uncle Jack’s brother, my cousin Ernest, my wicked cousin Ernest.</p></section>
+<section id="t-503" data-second="503"><a href="#t-503"><time datetime="PT503S">8:23</time></a> <cite>Algernon</cite><p dir="auto">Oh! I am not really wicked at all, cousin Cecily. You mustn’t think that I am wicked.</p></section>
+<section id="t-509" data-second="509"><a href="#t-509"><time datetime="PT509S">8:29</time></a> <cite>Cecily</cite><p dir="auto">If you are not, then you have certainly been deceiving us all in a very inexcusable manner. I hope you have not been leading a double life, pretending to be wicked and being really good all the time. That would be hypocrisy.</p></section>
+<section id="t-522" data-second="522"><a href="#t-522"><time datetime="PT522S">8:42</time></a> <cite>Narrator</cite><p dir="auto">Looks at her in amazement.</p></section>
+<section id="t-524" data-second="524"><a href="#t-524"><time datetime="PT524S">8:44</time></a> <cite>Algernon</cite><p dir="auto">Oh! Of course I have been rather reckless.</p></section>
+<section id="t-528" data-second="528"><a href="#t-528"><time datetime="PT528S">8:48</time></a> <cite>Cecily</cite><p dir="auto">I am glad to hear it.</p></section>
+<section id="t-530" data-second="530"><a href="#t-530"><time datetime="PT530S">8:50</time></a> <cite>Algernon</cite><p dir="auto">In fact, now you mention the subject, I have been very bad in my own small way.</p></section>
+<section id="t-536" data-second="536"><a href="#t-536"><time datetime="PT536S">8:56</time></a> <cite>Cecily</cite><p dir="auto">I don’t think you should be so proud of that, though I am sure it must have been very pleasant.</p></section>
+<section id="t-542" data-second="542"><a href="#t-542"><time datetime="PT542S">9:02</time></a> <cite>Algernon</cite><p dir="auto">It is much pleasanter being here with you.</p></section>
+<section id="t-544" data-second="544"><a href="#t-544"><time datetime="PT544S">9:04</time></a> <cite>Cecily</cite><p dir="auto">I can’t understand how you are here at all. Uncle Jack won’t be back till Monday afternoon.</p></section>
+<section id="t-549" data-second="549"><a href="#t-549"><time datetime="PT549S">9:09</time></a> <cite>Algernon</cite><p dir="auto">That is a great disappointment. I am obliged to go up by the first train on Monday morning. I have a business appointment that I am anxious ... to miss?</p></section>
+<section id="t-560" data-second="560"><a href="#t-560"><time datetime="PT560S">9:20</time></a> <cite>Cecily</cite><p dir="auto">Couldn’t you miss it anywhere but in London?</p></section>
+<section id="t-563" data-second="563"><a href="#t-563"><time datetime="PT563S">9:23</time></a> <cite>Algernon</cite><p dir="auto">No: the appointment is in London.</p></section>
+<section id="t-566" data-second="566"><a href="#t-566"><time datetime="PT566S">9:26</time></a> <cite>Cecily</cite><p dir="auto">Well, I know, of course, how important it is not to keep a business engagement, if one wants to retain any sense of the beauty of life, but still I think you had better wait till Uncle Jack arrives. I know he wants to speak to you about your emigrating.</p></section>
+<section id="t-579" data-second="579"><a href="#t-579"><time datetime="PT579S">9:39</time></a> <cite>Algernon</cite><p dir="auto">About my what?</p></section>
+<section id="t-581" data-second="581"><a href="#t-581"><time datetime="PT581S">9:41</time></a> <cite>Cecily</cite><p dir="auto">Your emigrating. He has gone up to buy your outfit.</p></section>
+<section id="t-584" data-second="584"><a href="#t-584"><time datetime="PT584S">9:44</time></a> <cite>Algernon</cite><p dir="auto">I certainly wouldn’t let Jack buy my outfit. He has no taste in neckties at all.</p></section>
+<section id="t-589" data-second="589"><a href="#t-589"><time datetime="PT589S">9:49</time></a> <cite>Cecily</cite><p dir="auto">I don’t think you will require neckties. Uncle Jack is sending you to Australia.</p></section>
+<section id="t-595" data-second="595"><a href="#t-595"><time datetime="PT595S">9:55</time></a> <cite>Algernon</cite><p dir="auto">Australia! I’d sooner die.</p></section>
+<section id="t-598" data-second="598"><a href="#t-598"><time datetime="PT598S">9:58</time></a> <cite>Cecily</cite><p dir="auto">Well, he said at dinner on Wednesday night, that you would have to choose between this world, the next world, and Australia.</p></section>
+<section id="t-606" data-second="606"><a href="#t-606"><time datetime="PT606S">10:06</time></a> <cite>Algernon</cite><p dir="auto">Oh, well! The accounts I have received of Australia and the next world, are not particularly encouraging. This world is good enough for me, cousin Cecily.</p></section>
+<section id="t-616" data-second="616"><a href="#t-616"><time datetime="PT616S">10:16</time></a> <cite>Cecily</cite><p dir="auto">Yes, but are you good enough for it?</p></section>
+<section id="t-618" data-second="618"><a href="#t-618"><time datetime="PT618S">10:18</time></a> <cite>Algernon</cite><p dir="auto">I’m afraid I’m not that. That is why I want you to reform me. You might make that your mission, if you don’t mind, cousin Cecily.</p></section>
+<section id="t-628" data-second="628"><a href="#t-628"><time datetime="PT628S">10:28</time></a> <cite>Cecily</cite><p dir="auto">I’m afraid I’ve no time, this afternoon.</p></section>
+<section id="t-630" data-second="630"><a href="#t-630"><time datetime="PT630S">10:30</time></a> <cite>Algernon</cite><p dir="auto">Well, would you mind my reforming myself this afternoon?</p></section>
+<section id="t-634" data-second="634"><a href="#t-634"><time datetime="PT634S">10:34</time></a> <cite>Cecily</cite><p dir="auto">It is rather Quixotic of you. But I think you should try.</p></section>
+<section id="t-638" data-second="638"><a href="#t-638"><time datetime="PT638S">10:38</time></a> <cite>Algernon</cite><p dir="auto">I will. I feel better already.</p></section>
+<section id="t-641" data-second="641"><a href="#t-641"><time datetime="PT641S">10:41</time></a> <cite>Cecily</cite><p dir="auto">You are looking a little worse.</p></section>
+<section id="t-642" data-second="642"><a href="#t-642"><time datetime="PT642S">10:42</time></a> <cite>Algernon</cite><p dir="auto">That is because I am hungry.</p></section>
+<section id="t-644" data-second="644"><a href="#t-644"><time datetime="PT644S">10:44</time></a> <cite>Cecily</cite><p dir="auto">How thoughtless of me. I should have remembered that when one is going to lead an entirely new life, one requires regular and wholesome meals. Won’t you come in?</p></section>
+<section id="t-654" data-second="654"><a href="#t-654"><time datetime="PT654S">10:54</time></a> <cite>Algernon</cite><p dir="auto">Thank you. Might I have a buttonhole first? I never have any appetite unless I have a buttonhole first.</p></section>
+<section id="t-661" data-second="661"><a href="#t-661"><time datetime="PT661S">11:01</time></a> <cite>Cecily</cite><p dir="auto">A Marechal Niel?</p></section>
+<section id="t-663" data-second="663"><a href="#t-663"><time datetime="PT663S">11:03</time></a> <cite>Narrator</cite><p dir="auto">Picks up scissors.</p></section>
+<section id="t-664" data-second="664"><a href="#t-664"><time datetime="PT664S">11:04</time></a> <cite>Algernon</cite><p dir="auto">No, I’d sooner have a pink rose.</p></section>
+<section id="t-668" data-second="668"><a href="#t-668"><time datetime="PT668S">11:08</time></a> <cite>Cecily</cite><p dir="auto">Why?</p></section>
+<section id="t-668-2" data-second="668"><a href="#t-668-2"><time datetime="PT668S">11:08</time></a> <cite>Narrator</cite><p dir="auto">Cuts a flower.</p></section>
+<section id="t-670" data-second="670"><a href="#t-670"><time datetime="PT670S">11:10</time></a> <cite>Algernon</cite><p dir="auto">Because you are like a pink rose, Cousin Cecily.</p></section>
+<section id="t-673" data-second="673"><a href="#t-673"><time datetime="PT673S">11:13</time></a> <cite>Cecily</cite><p dir="auto">I don’t think it can be right for you to talk to me like that. Miss Prism never says such things to me.</p></section>
+<section id="t-679" data-second="679"><a href="#t-679"><time datetime="PT679S">11:19</time></a> <cite>Algernon</cite><p dir="auto">Then Miss Prism is a short-sighted old lady.</p></section>
+<section id="t-682" data-second="682"><a href="#t-682"><time datetime="PT682S">11:22</time></a> <cite>Narrator</cite><p dir="auto">Cecily puts the rose in his buttonhole.</p></section>
+<section id="t-685" data-second="685"><a href="#t-685"><time datetime="PT685S">11:25</time></a> <cite>Algernon</cite><p dir="auto">You are the prettiest girl I ever saw.</p></section>
+<section id="t-688" data-second="688"><a href="#t-688"><time datetime="PT688S">11:28</time></a> <cite>Cecily</cite><p dir="auto">Miss Prism says that all good looks are a snare.</p></section>
+<section id="t-692" data-second="692"><a href="#t-692"><time datetime="PT692S">11:32</time></a> <cite>Algernon</cite><p dir="auto">They are a snare that every sensible man would like to be caught in.</p></section>
+<section id="t-696" data-second="696"><a href="#t-696"><time datetime="PT696S">11:36</time></a> <cite>Cecily</cite><p dir="auto">Oh, I don’t think I would care to catch a sensible man. I shouldn’t know what to talk to him about.</p></section>
+<section id="t-701" data-second="701"><a href="#t-701"><time datetime="PT701S">11:41</time></a> <cite>Narrator</cite><p dir="auto">They pass into the house. Miss Prism and Dr. Chasuble return.</p></section>
+<section id="t-705" data-second="705"><a href="#t-705"><time datetime="PT705S">11:45</time></a> <cite>Miss Prism</cite><p dir="auto">You are too much alone, dear Dr. Chasuble. You should get married. A misanthrope I can understand, a womanthrope, never!</p></section>
+<section id="t-716" data-second="716"><a href="#t-716"><time datetime="PT716S">11:56</time></a> <cite>Narrator</cite><p dir="auto">With a scholar’s shudder.</p></section>
+<section id="t-718" data-second="718"><a href="#t-718"><time datetime="PT718S">11:58</time></a> <cite>Chasuble</cite><p dir="auto">Believe me, I do not deserve so neologistic a phrase. The precept as well as the practice of the Primitive Church was distinctly against matrimony.</p></section>
+<section id="t-732" data-second="732"><a href="#t-732"><time datetime="PT732S">12:12</time></a> <cite>Miss Prism</cite><p dir="auto">That is obviously the reason why the Primitive Church has not lasted up to the present day. And you do not seem to realise, dear Doctor, that by persistently remaining single, a man converts himself into a permanent public temptation. Men should be more careful, this very celibacy leads weaker vessels astray.</p></section>
+<section id="t-755" data-second="755"><a href="#t-755"><time datetime="PT755S">12:35</time></a> <cite>Chasuble</cite><p dir="auto">But is a man not equally attractive when married?</p></section>
+<section id="t-759" data-second="759"><a href="#t-759"><time datetime="PT759S">12:39</time></a> <cite>Miss Prism</cite><p dir="auto">No married man is ever attractive except to his wife.</p></section>
+<section id="t-764" data-second="764"><a href="#t-764"><time datetime="PT764S">12:44</time></a> <cite>Chasuble</cite><p dir="auto">And often, I’ve been told, not even to her.</p></section>
+<section id="t-769" data-second="769"><a href="#t-769"><time datetime="PT769S">12:49</time></a> <cite>Miss Prism</cite><p dir="auto">That depends on the intellectual sympathies of the woman. Maturity can always be depended on. Ripeness can be trusted. Young women are green.</p></section>
+<section id="t-782" data-second="782"><a href="#t-782"><time datetime="PT782S">13:02</time></a> <cite>Narrator</cite><p dir="auto">Dr. Chasuble starts.</p></section>
+<section id="t-784" data-second="784"><a href="#t-784"><time datetime="PT784S">13:04</time></a> <cite>Miss Prism</cite><p dir="auto">I spoke horticulturally. My metaphor was drawn from fruits. But where is Cecily?</p></section>
+<section id="t-792" data-second="792"><a href="#t-792"><time datetime="PT792S">13:12</time></a> <cite>Chasuble</cite><p dir="auto">Perhaps she followed us to the schools.</p></section>
+<section id="t-795" data-second="795"><a href="#t-795"><time datetime="PT795S">13:15</time></a> <cite>Narrator</cite><p dir="auto">Enter Jack slowly from the back of the garden. He is dressed in the deepest mourning, with crape hatband and black gloves.</p></section>
+<section id="t-804" data-second="804"><a href="#t-804"><time datetime="PT804S">13:24</time></a> <cite>Miss Prism</cite><p dir="auto">Mr. Worthing!</p></section>
+<section id="t-806" data-second="806"><a href="#t-806"><time datetime="PT806S">13:26</time></a> <cite>Chasuble</cite><p dir="auto">Mr. Worthing?</p></section>
+<section id="t-807" data-second="807"><a href="#t-807"><time datetime="PT807S">13:27</time></a> <cite>Miss Prism</cite><p dir="auto">This is indeed a surprise. We did not look for you till Monday afternoon.</p></section>
+<section id="t-813" data-second="813"><a href="#t-813"><time datetime="PT813S">13:33</time></a> <cite>Narrator</cite><p dir="auto">Shakes Miss Prism’s hand in a tragic manner.</p></section>
+<section id="t-817" data-second="817"><a href="#t-817"><time datetime="PT817S">13:37</time></a> <cite>Jack</cite><p dir="auto">I have returned sooner than I expected. Dr. Chasuble, I hope you are well?</p></section>
+<section id="t-822" data-second="822"><a href="#t-822"><time datetime="PT822S">13:42</time></a> <cite>Chasuble</cite><p dir="auto">Dear Mr. Worthing, I trust this garb of woe does not betoken some terrible calamity?</p></section>
+<section id="t-830" data-second="830"><a href="#t-830"><time datetime="PT830S">13:50</time></a> <cite>Jack</cite><p dir="auto">My brother.</p></section>
+<section id="t-832" data-second="832"><a href="#t-832"><time datetime="PT832S">13:52</time></a> <cite>Miss Prism</cite><p dir="auto">More shameful debts and extravagance?</p></section>
+<section id="t-834" data-second="834"><a href="#t-834"><time datetime="PT834S">13:54</time></a> <cite>Chasuble</cite><p dir="auto">Still leading his life of pleasure?</p></section>
+<section id="t-838" data-second="838"><a href="#t-838"><time datetime="PT838S">13:58</time></a> <cite>Narrator</cite><p dir="auto">Shaking his head.</p></section>
+<section id="t-840" data-second="840"><a href="#t-840"><time datetime="PT840S">14:00</time></a> <cite>Jack</cite><p dir="auto">Dead!</p></section>
+<section id="t-841" data-second="841"><a href="#t-841"><time datetime="PT841S">14:01</time></a> <cite>Chasuble</cite><p dir="auto">Your brother Ernest dead?</p></section>
+<section id="t-844" data-second="844"><a href="#t-844"><time datetime="PT844S">14:04</time></a> <cite>Jack</cite><p dir="auto">Quite dead.</p></section>
+<section id="t-845" data-second="845"><a href="#t-845"><time datetime="PT845S">14:05</time></a> <cite>Miss Prism</cite><p dir="auto">What a lesson for him! I trust he will profit by it.</p></section>
+<section id="t-850" data-second="850"><a href="#t-850"><time datetime="PT850S">14:10</time></a> <cite>Chasuble</cite><p dir="auto">Mr. Worthing, I offer you my sincere condolence. You have at least the consolation of knowing that you were always the most generous and forgiving of brothers.</p></section>
+<section id="t-864" data-second="864"><a href="#t-864"><time datetime="PT864S">14:24</time></a> <cite>Jack</cite><p dir="auto">Poor Ernest! He had many faults, but it is a sad, sad blow.</p></section>
+<section id="t-870" data-second="870"><a href="#t-870"><time datetime="PT870S">14:30</time></a> <cite>Chasuble</cite><p dir="auto">Very sad indeed. Were you with him at the end?</p></section>
+<section id="t-874" data-second="874"><a href="#t-874"><time datetime="PT874S">14:34</time></a> <cite>Jack</cite><p dir="auto">No. He died abroad, in Paris, in fact. I had a telegram last night from the manager of the Grand Hotel.</p></section>
+<section id="t-882" data-second="882"><a href="#t-882"><time datetime="PT882S">14:42</time></a> <cite>Chasuble</cite><p dir="auto">Was the cause of death mentioned?</p></section>
+<section id="t-885" data-second="885"><a href="#t-885"><time datetime="PT885S">14:45</time></a> <cite>Jack</cite><p dir="auto">A severe chill, it seems.</p></section>
+<section id="t-887" data-second="887"><a href="#t-887"><time datetime="PT887S">14:47</time></a> <cite>Miss Prism</cite><p dir="auto">As a man sows, so shall he reap.</p></section>
+<section id="t-890" data-second="890"><a href="#t-890"><time datetime="PT890S">14:50</time></a> <cite>Narrator</cite><p dir="auto">Raising his hand.</p></section>
+<section id="t-894" data-second="894"><a href="#t-894"><time datetime="PT894S">14:54</time></a> <cite>Chasuble</cite><p dir="auto">Charity, dear Miss Prism, charity! None of us are perfect. I myself am peculiarly susceptible to draughts. Will the interment take place here?</p></section>
+<section id="t-906" data-second="906"><a href="#t-906"><time datetime="PT906S">15:06</time></a> <cite>Jack</cite><p dir="auto">No. He seems to have expressed a desire to be buried in Paris.</p></section>
+<section id="t-910" data-second="910"><a href="#t-910"><time datetime="PT910S">15:10</time></a> <cite>Chasuble</cite><p dir="auto">In Paris!</p></section>
+<section id="t-913" data-second="913"><a href="#t-913"><time datetime="PT913S">15:13</time></a> <cite>Narrator</cite><p dir="auto">Shakes his head.</p></section>
+<section id="t-915" data-second="915"><a href="#t-915"><time datetime="PT915S">15:15</time></a> <cite>Chasuble</cite><p dir="auto">I fear that hardly points to any very serious state of mind at the last. You would no doubt wish me to make some slight allusion to this tragic domestic affliction next Sunday.</p></section>
+<section id="t-929" data-second="929"><a href="#t-929"><time datetime="PT929S">15:29</time></a> <cite>Narrator</cite><p dir="auto">Jack presses his hand convulsively.</p></section>
+<section id="t-932" data-second="932"><a href="#t-932"><time datetime="PT932S">15:32</time></a> <cite>Chasuble</cite><p dir="auto">My sermon on the meaning of the manna in the wilderness can be adapted to almost any occasion, joyful, or, as in the present case, distressing.</p></section>
+<section id="t-944" data-second="944"><a href="#t-944"><time datetime="PT944S">15:44</time></a> <cite>Narrator</cite><p dir="auto">All sigh.</p></section>
+<section id="t-945" data-second="945"><a href="#t-945"><time datetime="PT945S">15:45</time></a> <cite>Chasuble</cite><p dir="auto">I have preached it at harvest celebrations, christenings, confirmations, on days of humiliation and festal days. The last time I delivered it was in the Cathedral, as a charity sermon on behalf of the Society for the Prevention of Discontent among the Upper Orders. The Bishop, who was present, was much struck by some of the analogies I drew.</p></section>
+<section id="t-975" data-second="975"><a href="#t-975"><time datetime="PT975S">16:15</time></a> <cite>Jack</cite><p dir="auto">Ah! that reminds me, you mentioned christenings I think, Dr. Chasuble? I suppose you know how to christen all right?</p></section>
+<section id="t-983" data-second="983"><a href="#t-983"><time datetime="PT983S">16:23</time></a> <cite>Narrator</cite><p dir="auto">Dr. Chasuble looks astounded.</p></section>
+<section id="t-985" data-second="985"><a href="#t-985"><time datetime="PT985S">16:25</time></a> <cite>Jack</cite><p dir="auto">I mean, of course, you are continually christening, aren’t you?</p></section>
+<section id="t-989" data-second="989"><a href="#t-989"><time datetime="PT989S">16:29</time></a> <cite>Miss Prism</cite><p dir="auto">It is, I regret to say, one of the Rector’s most constant duties in this parish. I have often spoken to the poorer classes on the subject. But they don’t seem to know what thrift is.</p></section>
+<section id="t-1002" data-second="1002"><a href="#t-1002"><time datetime="PT1002S">16:42</time></a> <cite>Chasuble</cite><p dir="auto">But is there any particular infant in whom you are interested, Mr. Worthing? Your brother was, I believe, unmarried, was he not?</p></section>
+<section id="t-1012" data-second="1012"><a href="#t-1012"><time datetime="PT1012S">16:52</time></a> <cite>Jack</cite><p dir="auto">Oh yes.</p></section>
+<section id="t-1013" data-second="1013"><a href="#t-1013"><time datetime="PT1013S">16:53</time></a> <cite>Miss Prism</cite><p dir="auto">People who live entirely for pleasure usually are.</p></section>
+<section id="t-1016" data-second="1016"><a href="#t-1016"><time datetime="PT1016S">16:56</time></a> <cite>Jack</cite><p dir="auto">But it is not for any child, dear Doctor. I am very fond of children. No! the fact is, I would like to be christened myself, this afternoon, if you have nothing better to do.</p></section>
+<section id="t-1027" data-second="1027"><a href="#t-1027"><time datetime="PT1027S">17:07</time></a> <cite>Chasuble</cite><p dir="auto">But surely, Mr. Worthing, you have been christened already?</p></section>
+<section id="t-1031" data-second="1031"><a href="#t-1031"><time datetime="PT1031S">17:11</time></a> <cite>Jack</cite><p dir="auto">I don’t remember anything about it.</p></section>
+<section id="t-1033" data-second="1033"><a href="#t-1033"><time datetime="PT1033S">17:13</time></a> <cite>Chasuble</cite><p dir="auto">But have you any grave doubts on the subject?</p></section>
+<section id="t-1036" data-second="1036"><a href="#t-1036"><time datetime="PT1036S">17:16</time></a> <cite>Jack</cite><p dir="auto">I certainly intend to have. Of course I don’t know if the thing would bother you in any way, or if you think I am a little too old now.</p></section>
+<section id="t-1045" data-second="1045"><a href="#t-1045"><time datetime="PT1045S">17:25</time></a> <cite>Chasuble</cite><p dir="auto">Not at all. The sprinkling, and, indeed, the immersion of adults is a perfectly canonical practice.</p></section>
+<section id="t-1054" data-second="1054"><a href="#t-1054"><time datetime="PT1054S">17:34</time></a> <cite>Jack</cite><p dir="auto">Immersion!</p></section>
+<section id="t-1055" data-second="1055"><a href="#t-1055"><time datetime="PT1055S">17:35</time></a> <cite>Chasuble</cite><p dir="auto">You need have no apprehensions. Sprinkling is all that is necessary, or indeed I think advisable. Our weather is so changeable. At what hour would you wish the ceremony performed?</p></section>
+<section id="t-1070" data-second="1070"><a href="#t-1070"><time datetime="PT1070S">17:50</time></a> <cite>Jack</cite><p dir="auto">Oh, I might trot round about five if that would suit you.</p></section>
+<section id="t-1074" data-second="1074"><a href="#t-1074"><time datetime="PT1074S">17:54</time></a> <cite>Chasuble</cite><p dir="auto">Perfectly, perfectly! In fact I have two similar ceremonies to perform at that time. A case of twins that occurred recently in one of the outlying cottages on your own estate. Poor Jenkins the carter, a most hard-working man.</p></section>
+<section id="t-1095" data-second="1095"><a href="#t-1095"><time datetime="PT1095S">18:15</time></a> <cite>Jack</cite><p dir="auto">Oh! I don’t see much fun in being christened along with other babies. It would be childish. Would half-past five do?</p></section>
+<section id="t-1103" data-second="1103"><a href="#t-1103"><time datetime="PT1103S">18:23</time></a> <cite>Chasuble</cite><p dir="auto">Admirably! Admirably!</p></section>
+<section id="t-1106" data-second="1106"><a href="#t-1106"><time datetime="PT1106S">18:26</time></a> <cite>Narrator</cite><p dir="auto">Takes out watch.</p></section>
+<section id="t-1108" data-second="1108"><a href="#t-1108"><time datetime="PT1108S">18:28</time></a> <cite>Chasuble</cite><p dir="auto">And now, dear Mr. Worthing, I will not intrude any longer into a house of sorrow. I would merely beg you not to be too much bowed down by grief. What seem to us bitter trials are often blessings in disguise.</p></section>
+<section id="t-1128" data-second="1128"><a href="#t-1128"><time datetime="PT1128S">18:48</time></a> <cite>Miss Prism</cite><p dir="auto">This seems to me a blessing of an extremely obvious kind.</p></section>
+<section id="t-1132" data-second="1132"><a href="#t-1132"><time datetime="PT1132S">18:52</time></a> <cite>Narrator</cite><p dir="auto">Enter Cecily from the house.</p></section>
+<section id="t-1134" data-second="1134"><a href="#t-1134"><time datetime="PT1134S">18:54</time></a> <cite>Cecily</cite><p dir="auto">Uncle Jack! Oh, I am pleased to see you back. But what horrid clothes you have got on! Do go and change them.</p></section>
+<section id="t-1142" data-second="1142"><a href="#t-1142"><time datetime="PT1142S">19:02</time></a> <cite>Miss Prism</cite><p dir="auto">Cecily!</p></section>
+<section id="t-1143" data-second="1143"><a href="#t-1143"><time datetime="PT1143S">19:03</time></a> <cite>Chasuble</cite><p dir="auto">My child! my child!</p></section>
+<section id="t-1146" data-second="1146"><a href="#t-1146"><time datetime="PT1146S">19:06</time></a> <cite>Narrator</cite><p dir="auto">Cecily goes towards Jack, he kisses her brow in a melancholy manner.</p></section>
+<section id="t-1151" data-second="1151"><a href="#t-1151"><time datetime="PT1151S">19:11</time></a> <cite>Cecily</cite><p dir="auto">What is the matter, Uncle Jack? Do look happy! You look as if you had toothache, and I have got such a surprise for you. Who do you think is in the dining-room? Your brother!</p></section>
+<section id="t-1162" data-second="1162"><a href="#t-1162"><time datetime="PT1162S">19:22</time></a> <cite>Jack</cite><p dir="auto">Who?</p></section>
+<section id="t-1163" data-second="1163"><a href="#t-1163"><time datetime="PT1163S">19:23</time></a> <cite>Cecily</cite><p dir="auto">Your brother Ernest. He arrived about half an hour ago.</p></section>
+<section id="t-1167" data-second="1167"><a href="#t-1167"><time datetime="PT1167S">19:27</time></a> <cite>Jack</cite><p dir="auto">What nonsense! I haven’t got a brother.</p></section>
+<section id="t-1169" data-second="1169"><a href="#t-1169"><time datetime="PT1169S">19:29</time></a> <cite>Cecily</cite><p dir="auto">Oh, don’t say that. However badly he may have behaved to you in the past he is still your brother. You couldn’t be so heartless as to disown him. I’ll tell him to come out. And you will shake hands with him, won’t you, Uncle Jack?</p></section>
+<section id="t-1184" data-second="1184"><a href="#t-1184"><time datetime="PT1184S">19:44</time></a> <cite>Narrator</cite><p dir="auto">Runs back into the house.</p></section>
+<section id="t-1186" data-second="1186"><a href="#t-1186"><time datetime="PT1186S">19:46</time></a> <cite>Chasuble</cite><p dir="auto">These are very joyful tidings.</p></section>
+<section id="t-1189" data-second="1189"><a href="#t-1189"><time datetime="PT1189S">19:49</time></a> <cite>Miss Prism</cite><p dir="auto">After we had all been resigned to his loss, his sudden return seems to me peculiarly distressing.</p></section>
+<section id="t-1195" data-second="1195"><a href="#t-1195"><time datetime="PT1195S">19:55</time></a> <cite>Jack</cite><p dir="auto">My brother is in the dining-room? I don’t know what it all means. I think it is perfectly absurd.</p></section>
+<section id="t-1202" data-second="1202"><a href="#t-1202"><time datetime="PT1202S">20:02</time></a> <cite>Narrator</cite><p dir="auto">Enter Algernon and Cecily hand in hand. They come slowly up to Jack.</p></section>
+<section id="t-1208" data-second="1208"><a href="#t-1208"><time datetime="PT1208S">20:08</time></a> <cite>Jack</cite><p dir="auto">Good heavens!</p></section>
+<section id="t-1210" data-second="1210"><a href="#t-1210"><time datetime="PT1210S">20:10</time></a> <cite>Narrator</cite><p dir="auto">Motions Algernon away.</p></section>
+<section id="t-1212" data-second="1212"><a href="#t-1212"><time datetime="PT1212S">20:12</time></a> <cite>Algernon</cite><p dir="auto">Brother John, I have come down from town to tell you that I am very sorry for all the trouble I have given you, and that I intend to lead a better life in the future.</p></section>
+<section id="t-1222" data-second="1222"><a href="#t-1222"><time datetime="PT1222S">20:22</time></a> <cite>Narrator</cite><p dir="auto">Jack glares at him and does not take his hand.</p></section>
+<section id="t-1226" data-second="1226"><a href="#t-1226"><time datetime="PT1226S">20:26</time></a> <cite>Cecily</cite><p dir="auto">Uncle Jack, you are not going to refuse your own brother’s hand?</p></section>
+<section id="t-1230" data-second="1230"><a href="#t-1230"><time datetime="PT1230S">20:30</time></a> <cite>Jack</cite><p dir="auto">Nothing will induce me to take his hand. I think his coming down here disgraceful. He knows perfectly well why.</p></section>
+<section id="t-1237" data-second="1237"><a href="#t-1237"><time datetime="PT1237S">20:37</time></a> <cite>Cecily</cite><p dir="auto">Uncle Jack, do be nice. There is some good in every one. Ernest has just been telling me about his poor invalid friend Mr. Bunbury whom he goes to visit so often. And surely there must be much good in one who is kind to an invalid, and leaves the pleasures of London to sit by a bed of pain.</p></section>
+<section id="t-1256" data-second="1256"><a href="#t-1256"><time datetime="PT1256S">20:56</time></a> <cite>Jack</cite><p dir="auto">Oh! he has been talking about Bunbury, has he?</p></section>
+<section id="t-1259" data-second="1259"><a href="#t-1259"><time datetime="PT1259S">20:59</time></a> <cite>Cecily</cite><p dir="auto">Yes, he has told me all about poor Mr. Bunbury, and his terrible state of health.</p></section>
+<section id="t-1265" data-second="1265"><a href="#t-1265"><time datetime="PT1265S">21:05</time></a> <cite>Jack</cite><p dir="auto">Bunbury! Well, I won’t have him talk to you about Bunbury or about anything else. It is enough to drive one perfectly frantic.</p></section>
+<section id="t-1273" data-second="1273"><a href="#t-1273"><time datetime="PT1273S">21:13</time></a> <cite>Algernon</cite><p dir="auto">Of course I admit that the faults were all on my side. But I must say that I think that Brother John’s coldness to me is peculiarly painful. I expected a more enthusiastic welcome, especially considering it is the first time I have come here.</p></section>
+<section id="t-1288" data-second="1288"><a href="#t-1288"><time datetime="PT1288S">21:28</time></a> <cite>Cecily</cite><p dir="auto">Uncle Jack, if you don’t shake hands with Ernest I will never forgive you.</p></section>
+<section id="t-1293" data-second="1293"><a href="#t-1293"><time datetime="PT1293S">21:33</time></a> <cite>Jack</cite><p dir="auto">Never forgive me?</p></section>
+<section id="t-1295" data-second="1295"><a href="#t-1295"><time datetime="PT1295S">21:35</time></a> <cite>Cecily</cite><p dir="auto">Never, never, never!</p></section>
+<section id="t-1297" data-second="1297"><a href="#t-1297"><time datetime="PT1297S">21:37</time></a> <cite>Jack</cite><p dir="auto">Well, this is the last time I shall ever do it.</p></section>
+<section id="t-1301" data-second="1301"><a href="#t-1301"><time datetime="PT1301S">21:41</time></a> <cite>Narrator</cite><p dir="auto">Shakes with Algernon and glares.</p></section>
+<section id="t-1303" data-second="1303"><a href="#t-1303"><time datetime="PT1303S">21:43</time></a> <cite>Chasuble</cite><p dir="auto">It’s pleasant, is it not, to see so perfect a reconciliation? I think we might leave the two brothers together.</p></section>
+<section id="t-1314" data-second="1314"><a href="#t-1314"><time datetime="PT1314S">21:54</time></a> <cite>Miss Prism</cite><p dir="auto">Cecily, you will come with us.</p></section>
+<section id="t-1316" data-second="1316"><a href="#t-1316"><time datetime="PT1316S">21:56</time></a> <cite>Cecily</cite><p dir="auto">Certainly, Miss Prism. My little task of reconciliation is over.</p></section>
+<section id="t-1321" data-second="1321"><a href="#t-1321"><time datetime="PT1321S">22:01</time></a> <cite>Chasuble</cite><p dir="auto">You have done a beautiful action to-day, dear child.</p></section>
+<section id="t-1325" data-second="1325"><a href="#t-1325"><time datetime="PT1325S">22:05</time></a> <cite>Miss Prism</cite><p dir="auto">We must not be premature in our judgments.</p></section>
+<section id="t-1329" data-second="1329"><a href="#t-1329"><time datetime="PT1329S">22:09</time></a> <cite>Cecily</cite><p dir="auto">I feel very happy.</p></section>
+<section id="t-1331" data-second="1331"><a href="#t-1331"><time datetime="PT1331S">22:11</time></a> <cite>Narrator</cite><p dir="auto">They all go off except Jack and Algernon.</p></section>
+<section id="t-1335" data-second="1335"><a href="#t-1335"><time datetime="PT1335S">22:15</time></a> <cite>Jack</cite><p dir="auto">You young scoundrel, Algy, you must get out of this place as soon as possible. I don’t allow any Bunburying here.</p></section>
+<section id="t-1341" data-second="1341"><a href="#t-1341"><time datetime="PT1341S">22:21</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman.</p></section>
+<section id="t-1342" data-second="1342"><a href="#t-1342"><time datetime="PT1342S">22:22</time></a> <cite>Merriman</cite><p dir="auto">I have put Mr. Ernest’s things in the room next to yours, sir. I suppose that is all right?</p></section>
+<section id="t-1347" data-second="1347"><a href="#t-1347"><time datetime="PT1347S">22:27</time></a> <cite>Jack</cite><p dir="auto">What?</p></section>
+<section id="t-1348" data-second="1348"><a href="#t-1348"><time datetime="PT1348S">22:28</time></a> <cite>Merriman</cite><p dir="auto">Mr. Ernest’s luggage, sir. I have unpacked it and put it in the room next to your own.</p></section>
+<section id="t-1354" data-second="1354"><a href="#t-1354"><time datetime="PT1354S">22:34</time></a> <cite>Jack</cite><p dir="auto">His luggage?</p></section>
+<section id="t-1355" data-second="1355"><a href="#t-1355"><time datetime="PT1355S">22:35</time></a> <cite>Merriman</cite><p dir="auto">Yes, sir. Three portmanteaus, a dressing-case, two hat-boxes, and a large luncheon-basket.</p></section>
+<section id="t-1361" data-second="1361"><a href="#t-1361"><time datetime="PT1361S">22:41</time></a> <cite>Algernon</cite><p dir="auto">I am afraid I can’t stay more than a week this time.</p></section>
+<section id="t-1364" data-second="1364"><a href="#t-1364"><time datetime="PT1364S">22:44</time></a> <cite>Jack</cite><p dir="auto">Merriman, order the dog-cart at once. Mr. Ernest has been suddenly called back to town.</p></section>
+<section id="t-1370" data-second="1370"><a href="#t-1370"><time datetime="PT1370S">22:50</time></a> <cite>Merriman</cite><p dir="auto">Yes, sir.</p></section>
+<section id="t-1371" data-second="1371"><a href="#t-1371"><time datetime="PT1371S">22:51</time></a> <cite>Narrator</cite><p dir="auto">Goes back into the house.</p></section>
+<section id="t-1373" data-second="1373"><a href="#t-1373"><time datetime="PT1373S">22:53</time></a> <cite>Algernon</cite><p dir="auto">What a fearful liar you are, Jack. I have not been called back to town at all.</p></section>
+<section id="t-1379" data-second="1379"><a href="#t-1379"><time datetime="PT1379S">22:59</time></a> <cite>Jack</cite><p dir="auto">Yes, you have.</p></section>
+<section id="t-1380" data-second="1380"><a href="#t-1380"><time datetime="PT1380S">23:00</time></a> <cite>Algernon</cite><p dir="auto">I haven’t heard any one call me.</p></section>
+<section id="t-1382" data-second="1382"><a href="#t-1382"><time datetime="PT1382S">23:02</time></a> <cite>Jack</cite><p dir="auto">Your duty as a gentleman calls you back.</p></section>
+<section id="t-1384" data-second="1384"><a href="#t-1384"><time datetime="PT1384S">23:04</time></a> <cite>Algernon</cite><p dir="auto">My duty as a gentleman has never interfered with my pleasures in the smallest degree.</p></section>
+<section id="t-1390" data-second="1390"><a href="#t-1390"><time datetime="PT1390S">23:10</time></a> <cite>Jack</cite><p dir="auto">I can quite understand that.</p></section>
+<section id="t-1392" data-second="1392"><a href="#t-1392"><time datetime="PT1392S">23:12</time></a> <cite>Algernon</cite><p dir="auto">Well, Cecily is a darling.</p></section>
+<section id="t-1395" data-second="1395"><a href="#t-1395"><time datetime="PT1395S">23:15</time></a> <cite>Jack</cite><p dir="auto">You are not to talk of Miss Cardew like that. I don’t like it.</p></section>
+<section id="t-1398" data-second="1398"><a href="#t-1398"><time datetime="PT1398S">23:18</time></a> <cite>Algernon</cite><p dir="auto">Well, I don’t like your clothes. You look perfectly ridiculous in them. Why on earth don’t you go up and change? It is perfectly childish to be in deep mourning for a man who is actually staying for a whole week with you in your house as a guest. I call it grotesque.</p></section>
+<section id="t-1414" data-second="1414"><a href="#t-1414"><time datetime="PT1414S">23:34</time></a> <cite>Jack</cite><p dir="auto">You are certainly not staying with me for a whole week as a guest or anything else. You have got to leave ... by the four-five train.</p></section>
+<section id="t-1421" data-second="1421"><a href="#t-1421"><time datetime="PT1421S">23:41</time></a> <cite>Algernon</cite><p dir="auto">I certainly won’t leave you so long as you are in mourning. It would be most unfriendly. If I were in mourning you would stay with me, I suppose. I should think it very unkind if you didn’t.</p></section>
+<section id="t-1433" data-second="1433"><a href="#t-1433"><time datetime="PT1433S">23:53</time></a> <cite>Jack</cite><p dir="auto">Well, will you go if I change my clothes?</p></section>
+<section id="t-1435" data-second="1435"><a href="#t-1435"><time datetime="PT1435S">23:55</time></a> <cite>Algernon</cite><p dir="auto">Yes, if you are not too long. I never saw anybody take so long to dress, and with such little result.</p></section>
+<section id="t-1442" data-second="1442"><a href="#t-1442"><time datetime="PT1442S">24:02</time></a> <cite>Jack</cite><p dir="auto">Well, at any rate, that is better than being always over-dressed as you are.</p></section>
+<section id="t-1446" data-second="1446"><a href="#t-1446"><time datetime="PT1446S">24:06</time></a> <cite>Algernon</cite><p dir="auto">If I am occasionally a little over-dressed, I make up for it by being always immensely over-educated.</p></section>
+<section id="t-1452" data-second="1452"><a href="#t-1452"><time datetime="PT1452S">24:12</time></a> <cite>Jack</cite><p dir="auto">Your vanity is ridiculous, your conduct an outrage, and your presence in my garden utterly absurd. However, you have got to catch the four-five, and I hope you will have a pleasant journey back to town. This Bunburying, as you call it, has not been a great success for you.</p></section>
+<section id="t-1469" data-second="1469"><a href="#t-1469"><time datetime="PT1469S">24:29</time></a> <cite>Narrator</cite><p dir="auto">Goes into the house.</p></section>
+<section id="t-1470" data-second="1470"><a href="#t-1470"><time datetime="PT1470S">24:30</time></a> <cite>Algernon</cite><p dir="auto">I think it has been a great success. I’m in love with Cecily, and that is everything.</p></section>
+<section id="t-1480" data-second="1480"><a href="#t-1480"><time datetime="PT1480S">24:40</time></a> <cite>Narrator</cite><p dir="auto">Enter Cecily at the back of the garden. She picks up the can and begins to water the flowers.</p></section>
+<section id="t-1486" data-second="1486"><a href="#t-1486"><time datetime="PT1486S">24:46</time></a> <cite>Algernon</cite><p dir="auto">But I must see her before I go, and make arrangements for another Bunbury. Ah, there she is.</p></section>
+<section id="t-1492" data-second="1492"><a href="#t-1492"><time datetime="PT1492S">24:52</time></a> <cite>Cecily</cite><p dir="auto">Oh, I merely came back to water the roses. I thought you were with Uncle Jack.</p></section>
+<section id="t-1498" data-second="1498"><a href="#t-1498"><time datetime="PT1498S">24:58</time></a> <cite>Algernon</cite><p dir="auto">He’s gone to order the dog-cart for me.</p></section>
+<section id="t-1500" data-second="1500"><a href="#t-1500"><time datetime="PT1500S">25:00</time></a> <cite>Cecily</cite><p dir="auto">Oh, is he going to take you for a nice drive?</p></section>
+<section id="t-1503" data-second="1503"><a href="#t-1503"><time datetime="PT1503S">25:03</time></a> <cite>Algernon</cite><p dir="auto">He’s going to send me away.</p></section>
+<section id="t-1505" data-second="1505"><a href="#t-1505"><time datetime="PT1505S">25:05</time></a> <cite>Cecily</cite><p dir="auto">Then have we got to part?</p></section>
+<section id="t-1506" data-second="1506"><a href="#t-1506"><time datetime="PT1506S">25:06</time></a> <cite>Algernon</cite><p dir="auto">I am afraid so. It’s a very painful parting.</p></section>
+<section id="t-1511" data-second="1511"><a href="#t-1511"><time datetime="PT1511S">25:11</time></a> <cite>Cecily</cite><p dir="auto">It is always painful to part from people whom one has known for a very brief space of time. The absence of old friends one can endure with equanimity. But even a momentary separation from anyone to whom one has just been introduced is almost unbearable.</p></section>
+<section id="t-1527" data-second="1527"><a href="#t-1527"><time datetime="PT1527S">25:27</time></a> <cite>Algernon</cite><p dir="auto">Thank you.</p></section>
+<section id="t-1529" data-second="1529"><a href="#t-1529"><time datetime="PT1529S">25:29</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman.</p></section>
+<section id="t-1530" data-second="1530"><a href="#t-1530"><time datetime="PT1530S">25:30</time></a> <cite>Merriman</cite><p dir="auto">The dog-cart is at the door, sir.</p></section>
+<section id="t-1532" data-second="1532"><a href="#t-1532"><time datetime="PT1532S">25:32</time></a> <cite>Narrator</cite><p dir="auto">Algernon looks appealingly at Cecily.</p></section>
+<section id="t-1535" data-second="1535"><a href="#t-1535"><time datetime="PT1535S">25:35</time></a> <cite>Cecily</cite><p dir="auto">It can wait, Merriman for ... five minutes.</p></section>
+<section id="t-1538" data-second="1538"><a href="#t-1538"><time datetime="PT1538S">25:38</time></a> <cite>Merriman</cite><p dir="auto">Yes, Miss.</p></section>
+<section id="t-1540" data-second="1540"><a href="#t-1540"><time datetime="PT1540S">25:40</time></a> <cite>Narrator</cite><p dir="auto">Exit Merriman.</p></section>
+<section id="t-1541" data-second="1541"><a href="#t-1541"><time datetime="PT1541S">25:41</time></a> <cite>Algernon</cite><p dir="auto">I hope, Cecily, I shall not offend you if I state quite frankly and openly that you seem to me to be in every way the visible personification of absolute perfection.</p></section>
+<section id="t-1552" data-second="1552"><a href="#t-1552"><time datetime="PT1552S">25:52</time></a> <cite>Cecily</cite><p dir="auto">I think your frankness does you great credit, Ernest. If you will allow me, I will copy your remarks into my diary.</p></section>
+<section id="t-1559" data-second="1559"><a href="#t-1559"><time datetime="PT1559S">25:59</time></a> <cite>Narrator</cite><p dir="auto">Goes over to table and begins writing in diary.</p></section>
+<section id="t-1562" data-second="1562"><a href="#t-1562"><time datetime="PT1562S">26:02</time></a> <cite>Algernon</cite><p dir="auto">Do you really keep a diary? I’d give anything to look at it. May I?</p></section>
+<section id="t-1567" data-second="1567"><a href="#t-1567"><time datetime="PT1567S">26:07</time></a> <cite>Cecily</cite><p dir="auto">Oh no.</p></section>
+<section id="t-1568" data-second="1568"><a href="#t-1568"><time datetime="PT1568S">26:08</time></a> <cite>Narrator</cite><p dir="auto">Puts her hand over it.</p></section>
+<section id="t-1570" data-second="1570"><a href="#t-1570"><time datetime="PT1570S">26:10</time></a> <cite>Cecily</cite><p dir="auto">You see, it is simply a very young girl’s record of her own thoughts and impressions, and consequently meant for publication. When it appears in volume form I hope you will order a copy. But pray, Ernest, don’t stop. I delight in taking down from dictation. I have reached ‘absolute perfection’. You can go on. I am quite ready for more.</p></section>
+<section id="t-1593" data-second="1593"><a href="#t-1593"><time datetime="PT1593S">26:33</time></a> <cite>Narrator</cite><p dir="auto">Somewhat taken aback.</p></section>
+<section id="t-1595" data-second="1595"><a href="#t-1595"><time datetime="PT1595S">26:35</time></a> <cite>Algernon</cite><p dir="auto">Ahem! Ahem!</p></section>
+<section id="t-1597" data-second="1597"><a href="#t-1597"><time datetime="PT1597S">26:37</time></a> <cite>Cecily</cite><p dir="auto">Oh, don’t cough, Ernest. When one is dictating one should speak fluently and not cough. Besides, I don’t know how to spell a cough.</p></section>
+<section id="t-1605" data-second="1605"><a href="#t-1605"><time datetime="PT1605S">26:45</time></a> <cite>Narrator</cite><p dir="auto">Writes as Algernon speaks.</p></section>
+<section id="t-1608" data-second="1608"><a href="#t-1608"><time datetime="PT1608S">26:48</time></a> <cite>Algernon</cite><p dir="auto">Cecily, ever since I first looked upon your wonderful and incomparable beauty, I have dared to love you wildly, passionately, devotedly, hopelessly.</p></section>
+<section id="t-1616" data-second="1616"><a href="#t-1616"><time datetime="PT1616S">26:56</time></a> <cite>Cecily</cite><p dir="auto">I don’t think that you should tell me that you love me wildly, passionately, devotedly, hopelessly. Hopelessly doesn’t seem to make much sense, does it?</p></section>
+<section id="t-1627" data-second="1627"><a href="#t-1627"><time datetime="PT1627S">27:07</time></a> <cite>Algernon</cite><p dir="auto">Cecily!</p></section>
+<section id="t-1628" data-second="1628"><a href="#t-1628"><time datetime="PT1628S">27:08</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman.</p></section>
+<section id="t-1629" data-second="1629"><a href="#t-1629"><time datetime="PT1629S">27:09</time></a> <cite>Merriman</cite><p dir="auto">The dog-cart is waiting, sir.</p></section>
+<section id="t-1632" data-second="1632"><a href="#t-1632"><time datetime="PT1632S">27:12</time></a> <cite>Algernon</cite><p dir="auto">Tell it to come round next week, at the same hour.</p></section>
+<section id="t-1635" data-second="1635"><a href="#t-1635"><time datetime="PT1635S">27:15</time></a> <cite>Narrator</cite><p dir="auto">Looks at Cecily, who makes no sign.</p></section>
+<section id="t-1638" data-second="1638"><a href="#t-1638"><time datetime="PT1638S">27:18</time></a> <cite>Merriman</cite><p dir="auto">Yes, sir.</p></section>
+<section id="t-1640" data-second="1640"><a href="#t-1640"><time datetime="PT1640S">27:20</time></a> <cite>Narrator</cite><p dir="auto">Merriman retires.</p></section>
+<section id="t-1642" data-second="1642"><a href="#t-1642"><time datetime="PT1642S">27:22</time></a> <cite>Cecily</cite><p dir="auto">Uncle Jack would be very much annoyed if he knew you were staying on till next week, at the same hour.</p></section>
+<section id="t-1647" data-second="1647"><a href="#t-1647"><time datetime="PT1647S">27:27</time></a> <cite>Algernon</cite><p dir="auto">Oh, I don’t care about Jack. I don’t care for anybody in the whole world but you. I love you, Cecily. You will marry me, won’t you?</p></section>
+<section id="t-1656" data-second="1656"><a href="#t-1656"><time datetime="PT1656S">27:36</time></a> <cite>Cecily</cite><p dir="auto">You silly boy! Of course. Why, we have been engaged for the last three months.</p></section>
+<section id="t-1662" data-second="1662"><a href="#t-1662"><time datetime="PT1662S">27:42</time></a> <cite>Algernon</cite><p dir="auto">For the last three months?</p></section>
+<section id="t-1664" data-second="1664"><a href="#t-1664"><time datetime="PT1664S">27:44</time></a> <cite>Cecily</cite><p dir="auto">Yes, it will be exactly three months on Thursday.</p></section>
+<section id="t-1667" data-second="1667"><a href="#t-1667"><time datetime="PT1667S">27:47</time></a> <cite>Algernon</cite><p dir="auto">But how did we become engaged?</p></section>
+<section id="t-1670" data-second="1670"><a href="#t-1670"><time datetime="PT1670S">27:50</time></a> <cite>Cecily</cite><p dir="auto">Well, ever since dear Uncle Jack first confessed to us that he had a younger brother who was very wicked and bad, you of course have formed the chief topic of conversation between myself and Miss Prism. And of course a man who is much talked about is always very attractive. One feels there must be something in him, after all. I daresay it was foolish of me, but I fell in love with you, Ernest.</p></section>
+<section id="t-1695" data-second="1695"><a href="#t-1695"><time datetime="PT1695S">28:15</time></a> <cite>Algernon</cite><p dir="auto">Darling! And when was the engagement actually settled?</p></section>
+<section id="t-1699" data-second="1699"><a href="#t-1699"><time datetime="PT1699S">28:19</time></a> <cite>Cecily</cite><p dir="auto">On the 14th of February last. Worn out by your entire ignorance of my existence, I determined to end the matter one way or the other, and after a long struggle with myself I accepted you under this dear old tree here. The next day I bought this little ring in your name, and this is the little bangle with the true lover’s knot I promised you always to wear.</p></section>
+<section id="t-1722" data-second="1722"><a href="#t-1722"><time datetime="PT1722S">28:42</time></a> <cite>Algernon</cite><p dir="auto">Did I give you this? It’s very pretty, isn’t it?</p></section>
+<section id="t-1726" data-second="1726"><a href="#t-1726"><time datetime="PT1726S">28:46</time></a> <cite>Cecily</cite><p dir="auto">Yes, you’ve wonderfully good taste, Ernest. It’s the excuse I’ve always given for your leading such a bad life. And this is the box in which I keep all your dear letters.</p></section>
+<section id="t-1736" data-second="1736"><a href="#t-1736"><time datetime="PT1736S">28:56</time></a> <cite>Narrator</cite><p dir="auto">Kneels at table, opens box, and produces letters tied up with blue ribbon.</p></section>
+<section id="t-1742" data-second="1742"><a href="#t-1742"><time datetime="PT1742S">29:02</time></a> <cite>Algernon</cite><p dir="auto">My letters! But, my own sweet Cecily, I have never written you any letters.</p></section>
+<section id="t-1749" data-second="1749"><a href="#t-1749"><time datetime="PT1749S">29:09</time></a> <cite>Cecily</cite><p dir="auto">You need hardly remind me of that, Ernest. I remember only too well that I was forced to write your letters for you. I wrote always three times a week, and sometimes oftener.</p></section>
+<section id="t-1759" data-second="1759"><a href="#t-1759"><time datetime="PT1759S">29:19</time></a> <cite>Algernon</cite><p dir="auto">Oh, do let me read them, Cecily?</p></section>
+<section id="t-1762" data-second="1762"><a href="#t-1762"><time datetime="PT1762S">29:22</time></a> <cite>Cecily</cite><p dir="auto">Oh, I couldn’t possibly. They would make you far too conceited.</p></section>
+<section id="t-1766" data-second="1766"><a href="#t-1766"><time datetime="PT1766S">29:26</time></a> <cite>Narrator</cite><p dir="auto">Replaces box.</p></section>
+<section id="t-1768" data-second="1768"><a href="#t-1768"><time datetime="PT1768S">29:28</time></a> <cite>Cecily</cite><p dir="auto">The three you wrote me after I had broken off the engagement are so beautiful, and so badly spelled, that even now I can hardly read them without crying a little.</p></section>
+<section id="t-1777" data-second="1777"><a href="#t-1777"><time datetime="PT1777S">29:37</time></a> <cite>Algernon</cite><p dir="auto">But was our engagement ever broken off?</p></section>
+<section id="t-1780" data-second="1780"><a href="#t-1780"><time datetime="PT1780S">29:40</time></a> <cite>Cecily</cite><p dir="auto">Of course it was. On the 22nd of last March. You can see the entry if you like.</p></section>
+<section id="t-1785" data-second="1785"><a href="#t-1785"><time datetime="PT1785S">29:45</time></a> <cite>Narrator</cite><p dir="auto">Shows diary.</p></section>
+<section id="t-1786" data-second="1786"><a href="#t-1786"><time datetime="PT1786S">29:46</time></a> <cite>Cecily</cite><p dir="auto">‘To-day I broke off my engagement with Ernest. I feel it is better to do so. The weather still continues charming.’</p></section>
+<section id="t-1794" data-second="1794"><a href="#t-1794"><time datetime="PT1794S">29:54</time></a> <cite>Algernon</cite><p dir="auto">But why on earth did you break it off? What had I done? I had done nothing at all. Cecily, I am very much hurt indeed to hear you broke it off. Particularly when the weather was so charming.</p></section>
+<section id="t-1805" data-second="1805"><a href="#t-1805"><time datetime="PT1805S">30:05</time></a> <cite>Cecily</cite><p dir="auto">It would hardly have been a really serious engagement if it hadn’t been broken off at least once. But I forgave you before the week was out.</p></section>
+<section id="t-1813" data-second="1813"><a href="#t-1813"><time datetime="PT1813S">30:13</time></a> <cite>Narrator</cite><p dir="auto">Crossing to her, and kneeling.</p></section>
+<section id="t-1816" data-second="1816"><a href="#t-1816"><time datetime="PT1816S">30:16</time></a> <cite>Algernon</cite><p dir="auto">What a perfect angel you are, Cecily.</p></section>
+<section id="t-1819" data-second="1819"><a href="#t-1819"><time datetime="PT1819S">30:19</time></a> <cite>Cecily</cite><p dir="auto">You dear romantic boy.</p></section>
+<section id="t-1821" data-second="1821"><a href="#t-1821"><time datetime="PT1821S">30:21</time></a> <cite>Narrator</cite><p dir="auto">He kisses her, she puts her fingers through his hair.</p></section>
+<section id="t-1825" data-second="1825"><a href="#t-1825"><time datetime="PT1825S">30:25</time></a> <cite>Cecily</cite><p dir="auto">I hope your hair curls naturally, does it?</p></section>
+<section id="t-1828" data-second="1828"><a href="#t-1828"><time datetime="PT1828S">30:28</time></a> <cite>Algernon</cite><p dir="auto">Yes, darling, with a little help from others.</p></section>
+<section id="t-1830" data-second="1830"><a href="#t-1830"><time datetime="PT1830S">30:30</time></a> <cite>Cecily</cite><p dir="auto">I am so glad.</p></section>
+<section id="t-1832" data-second="1832"><a href="#t-1832"><time datetime="PT1832S">30:32</time></a> <cite>Algernon</cite><p dir="auto">You’ll never break off our engagement again, Cecily?</p></section>
+<section id="t-1835" data-second="1835"><a href="#t-1835"><time datetime="PT1835S">30:35</time></a> <cite>Cecily</cite><p dir="auto">I don’t think I could break it off now that I have actually met you. Besides, of course, there is the question of your name.</p></section>
+<section id="t-1842" data-second="1842"><a href="#t-1842"><time datetime="PT1842S">30:42</time></a> <cite>Algernon</cite><p dir="auto">Yes, of course.</p></section>
+<section id="t-1844" data-second="1844"><a href="#t-1844"><time datetime="PT1844S">30:44</time></a> <cite>Cecily</cite><p dir="auto">You must not laugh at me, darling, but it had always been a girlish dream of mine to love some one whose name was Ernest.</p></section>
+<section id="t-1852" data-second="1852"><a href="#t-1852"><time datetime="PT1852S">30:52</time></a> <cite>Narrator</cite><p dir="auto">Algernon rises, Cecily also.</p></section>
+<section id="t-1855" data-second="1855"><a href="#t-1855"><time datetime="PT1855S">30:55</time></a> <cite>Cecily</cite><p dir="auto">There is something in that name that seems to inspire absolute confidence. I pity any poor married woman whose husband is not called Ernest.</p></section>
+<section id="t-1865" data-second="1865"><a href="#t-1865"><time datetime="PT1865S">31:05</time></a> <cite>Algernon</cite><p dir="auto">But, my dear child, do you mean to say you could not love me if I had some other name?</p></section>
+<section id="t-1871" data-second="1871"><a href="#t-1871"><time datetime="PT1871S">31:11</time></a> <cite>Cecily</cite><p dir="auto">But what name?</p></section>
+<section id="t-1872" data-second="1872"><a href="#t-1872"><time datetime="PT1872S">31:12</time></a> <cite>Algernon</cite><p dir="auto">Oh, any name you like, Algernon, for instance ...</p></section>
+<section id="t-1876" data-second="1876"><a href="#t-1876"><time datetime="PT1876S">31:16</time></a> <cite>Cecily</cite><p dir="auto">But I don’t like the name of Algernon.</p></section>
+<section id="t-1879" data-second="1879"><a href="#t-1879"><time datetime="PT1879S">31:19</time></a> <cite>Algernon</cite><p dir="auto">Well, my own dear, sweet, loving little darling, I really can’t see why you should object to the name of Algernon. It is not at all a bad name. In fact, it is rather an aristocratic name. Half of the chaps who get into the Bankruptcy Court are called Algernon. But seriously, Cecily . . .</p></section>
+<section id="t-1897" data-second="1897"><a href="#t-1897"><time datetime="PT1897S">31:37</time></a> <cite>Narrator</cite><p dir="auto">Moving to her</p></section>
+<section id="t-1898" data-second="1898"><a href="#t-1898"><time datetime="PT1898S">31:38</time></a> <cite>Algernon</cite><p dir="auto">... if my name was Algy, couldn’t you love me?</p></section>
+<section id="t-1902" data-second="1902"><a href="#t-1902"><time datetime="PT1902S">31:42</time></a> <cite>Narrator</cite><p dir="auto">Rising.</p></section>
+<section id="t-1903" data-second="1903"><a href="#t-1903"><time datetime="PT1903S">31:43</time></a> <cite>Cecily</cite><p dir="auto">I might respect you, Ernest, I might admire your character, but I fear that I should not be able to give you my undivided attention.</p></section>
+<section id="t-1912" data-second="1912"><a href="#t-1912"><time datetime="PT1912S">31:52</time></a> <cite>Algernon</cite><p dir="auto">Ahem! Cecily! Your Rector here is, I suppose, thoroughly experienced in the practice of all the rites and ceremonials of the Church?</p></section>
+<section id="t-1922" data-second="1922"><a href="#t-1922"><time datetime="PT1922S">32:02</time></a> <cite>Cecily</cite><p dir="auto">Oh, yes. Dr. Chasuble is a most learned man. He has never written a single book, so you can imagine how much he knows.</p></section>
+<section id="t-1930" data-second="1930"><a href="#t-1930"><time datetime="PT1930S">32:10</time></a> <cite>Algernon</cite><p dir="auto">I must see him at once on a most important christening, I mean on most important business.</p></section>
+<section id="t-1935" data-second="1935"><a href="#t-1935"><time datetime="PT1935S">32:15</time></a> <cite>Cecily</cite><p dir="auto">Oh!</p></section>
+<section id="t-1935-2" data-second="1935"><a href="#t-1935-2"><time datetime="PT1935S">32:15</time></a> <cite>Algernon</cite><p dir="auto">I shan’t be away more than half an hour.</p></section>
+<section id="t-1938" data-second="1938"><a href="#t-1938"><time datetime="PT1938S">32:18</time></a> <cite>Cecily</cite><p dir="auto">Considering that we have been engaged since February the 14th, and that I only met you to-day for the first time, I think it is rather hard that you should leave me for so long a period as half an hour. Couldn’t you make it twenty minutes?</p></section>
+<section id="t-1950" data-second="1950"><a href="#t-1950"><time datetime="PT1950S">32:30</time></a> <cite>Algernon</cite><p dir="auto">I’ll be back in no time.</p></section>
+<section id="t-1952" data-second="1952"><a href="#t-1952"><time datetime="PT1952S">32:32</time></a> <cite>Narrator</cite><p dir="auto">Kisses her and rushes down the garden.</p></section>
+<section id="t-1955" data-second="1955"><a href="#t-1955"><time datetime="PT1955S">32:35</time></a> <cite>Cecily</cite><p dir="auto">What an impetuous boy he is! I like his hair so much. I must enter his proposal in my diary.</p></section>
+<section id="t-1962" data-second="1962"><a href="#t-1962"><time datetime="PT1962S">32:42</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman.</p></section>
+<section id="t-1963" data-second="1963"><a href="#t-1963"><time datetime="PT1963S">32:43</time></a> <cite>Merriman</cite><p dir="auto">A Miss Fairfax has just called to see Mr. Worthing. On very important business, Miss Fairfax states.</p></section>
+<section id="t-1973" data-second="1973"><a href="#t-1973"><time datetime="PT1973S">32:53</time></a> <cite>Cecily</cite><p dir="auto">Isn’t Mr. Worthing in his library?</p></section>
+<section id="t-1975" data-second="1975"><a href="#t-1975"><time datetime="PT1975S">32:55</time></a> <cite>Merriman</cite><p dir="auto">Mr. Worthing went over in the direction of the Rectory some time ago.</p></section>
+<section id="t-1978" data-second="1978"><a href="#t-1978"><time datetime="PT1978S">32:58</time></a> <cite>Cecily</cite><p dir="auto">Pray ask the lady to come out here, Mr. Worthing is sure to be back soon. And you can bring tea.</p></section>
+<section id="t-1984" data-second="1984"><a href="#t-1984"><time datetime="PT1984S">33:04</time></a> <cite>Merriman</cite><p dir="auto">Yes, Miss.</p></section>
+<section id="t-1985" data-second="1985"><a href="#t-1985"><time datetime="PT1985S">33:05</time></a> <cite>Narrator</cite><p dir="auto">Goes out.</p></section>
+<section id="t-1986" data-second="1986"><a href="#t-1986"><time datetime="PT1986S">33:06</time></a> <cite>Cecily</cite><p dir="auto">Miss Fairfax! I suppose one of the many good elderly women who are associated with Uncle Jack in some of his philanthropic work in London. I don’t quite like women who are interested in philanthropic work. I think it is so forward of them.</p></section>
+<section id="t-2001" data-second="2001"><a href="#t-2001"><time datetime="PT2001S">33:21</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman.</p></section>
+<section id="t-2002" data-second="2002"><a href="#t-2002"><time datetime="PT2002S">33:22</time></a> <cite>Merriman</cite><p dir="auto">Miss Fairfax.</p></section>
+<section id="t-2005" data-second="2005"><a href="#t-2005"><time datetime="PT2005S">33:25</time></a> <cite>Narrator</cite><p dir="auto">Enter Gwendolen. Exit Merriman. Advancing to meet her.</p></section>
+<section id="t-2010" data-second="2010"><a href="#t-2010"><time datetime="PT2010S">33:30</time></a> <cite>Cecily</cite><p dir="auto">Pray let me introduce myself to you. My name is Cecily Cardew.</p></section>
+<section id="t-2015" data-second="2015"><a href="#t-2015"><time datetime="PT2015S">33:35</time></a> <cite>Gwendolen</cite><p dir="auto">Cecily Cardew?</p></section>
+<section id="t-2017" data-second="2017"><a href="#t-2017"><time datetime="PT2017S">33:37</time></a> <cite>Narrator</cite><p dir="auto">Moving to her and shaking hands.</p></section>
+<section id="t-2019" data-second="2019"><a href="#t-2019"><time datetime="PT2019S">33:39</time></a> <cite>Gwendolen</cite><p dir="auto">What a very sweet name! Something tells me that we are going to be great friends. I like you already more than I can say. My first impressions of people are never wrong.</p></section>
+<section id="t-2032" data-second="2032"><a href="#t-2032"><time datetime="PT2032S">33:52</time></a> <cite>Cecily</cite><p dir="auto">How nice of you to like me so much after we have known each other such a comparatively short time. Pray sit down.</p></section>
+<section id="t-2039" data-second="2039"><a href="#t-2039"><time datetime="PT2039S">33:59</time></a> <cite>Narrator</cite><p dir="auto">Still standing up.</p></section>
+<section id="t-2040" data-second="2040"><a href="#t-2040"><time datetime="PT2040S">34:00</time></a> <cite>Gwendolen</cite><p dir="auto">I may call you Cecily, may I not?</p></section>
+<section id="t-2043" data-second="2043"><a href="#t-2043"><time datetime="PT2043S">34:03</time></a> <cite>Cecily</cite><p dir="auto">With pleasure!</p></section>
+<section id="t-2044" data-second="2044"><a href="#t-2044"><time datetime="PT2044S">34:04</time></a> <cite>Gwendolen</cite><p dir="auto">And you will always call me Gwendolen, won’t you?</p></section>
+<section id="t-2047" data-second="2047"><a href="#t-2047"><time datetime="PT2047S">34:07</time></a> <cite>Cecily</cite><p dir="auto">If you wish.</p></section>
+<section id="t-2048" data-second="2048"><a href="#t-2048"><time datetime="PT2048S">34:08</time></a> <cite>Gwendolen</cite><p dir="auto">Then that is all quite settled, is it not?</p></section>
+<section id="t-2051" data-second="2051"><a href="#t-2051"><time datetime="PT2051S">34:11</time></a> <cite>Cecily</cite><p dir="auto">I hope so.</p></section>
+<section id="t-2053" data-second="2053"><a href="#t-2053"><time datetime="PT2053S">34:13</time></a> <cite>Narrator</cite><p dir="auto">A pause. They both sit down together.</p></section>
+<section id="t-2056" data-second="2056"><a href="#t-2056"><time datetime="PT2056S">34:16</time></a> <cite>Gwendolen</cite><p dir="auto">Perhaps this might be a favourable opportunity for my mentioning who I am. My father is Lord Bracknell. You have never heard of papa, I suppose?</p></section>
+<section id="t-2065" data-second="2065"><a href="#t-2065"><time datetime="PT2065S">34:25</time></a> <cite>Cecily</cite><p dir="auto">I don’t think so.</p></section>
+<section id="t-2067" data-second="2067"><a href="#t-2067"><time datetime="PT2067S">34:27</time></a> <cite>Gwendolen</cite><p dir="auto">Outside the family circle, papa, I am glad to say, is entirely unknown. I think that is quite as it should be. The home seems to me to be the proper sphere for the man. And certainly once a man begins to neglect his domestic duties he becomes painfully effeminate, does he not? And I don’t like that. It makes men so very attractive. Cecily, mamma, whose views on education are remarkably strict, has brought me up to be extremely short-sighted, it is part of her system, so do you mind my looking at you through my glasses?</p></section>
+<section id="t-2104" data-second="2104"><a href="#t-2104"><time datetime="PT2104S">35:04</time></a> <cite>Cecily</cite><p dir="auto">Oh! not at all, Gwendolen. I am very fond of being looked at.</p></section>
+<section id="t-2109" data-second="2109"><a href="#t-2109"><time datetime="PT2109S">35:09</time></a> <cite>Narrator</cite><p dir="auto">After examining Cecily carefully through a lorgnette.</p></section>
+<section id="t-2112" data-second="2112"><a href="#t-2112"><time datetime="PT2112S">35:12</time></a> <cite>Gwendolen</cite><p dir="auto">You are here on a short visit, I suppose.</p></section>
+<section id="t-2115" data-second="2115"><a href="#t-2115"><time datetime="PT2115S">35:15</time></a> <cite>Cecily</cite><p dir="auto">Oh no! I live here.</p></section>
+<section id="t-2117" data-second="2117"><a href="#t-2117"><time datetime="PT2117S">35:17</time></a> <cite>Gwendolen</cite><p dir="auto">Really? Your mother, no doubt, or some female relative of advanced years, resides here also?</p></section>
+<section id="t-2124" data-second="2124"><a href="#t-2124"><time datetime="PT2124S">35:24</time></a> <cite>Cecily</cite><p dir="auto">Oh no! I have no mother, nor, in fact, any relations.</p></section>
+<section id="t-2129" data-second="2129"><a href="#t-2129"><time datetime="PT2129S">35:29</time></a> <cite>Gwendolen</cite><p dir="auto">Indeed?</p></section>
+<section id="t-2131" data-second="2131"><a href="#t-2131"><time datetime="PT2131S">35:31</time></a> <cite>Cecily</cite><p dir="auto">My dear guardian, with the assistance of Miss Prism, has the arduous task of looking after me.</p></section>
+<section id="t-2137" data-second="2137"><a href="#t-2137"><time datetime="PT2137S">35:37</time></a> <cite>Gwendolen</cite><p dir="auto">Your guardian?</p></section>
+<section id="t-2138" data-second="2138"><a href="#t-2138"><time datetime="PT2138S">35:38</time></a> <cite>Cecily</cite><p dir="auto">Yes, I am Mr. Worthing’s ward.</p></section>
+<section id="t-2141" data-second="2141"><a href="#t-2141"><time datetime="PT2141S">35:41</time></a> <cite>Gwendolen</cite><p dir="auto">Oh! It is strange he never mentioned to me that he had a ward. How secretive of him! He grows more interesting hourly. I am not sure, however, that the news inspires me with feelings of unmixed delight. I am very fond of you, Cecily, I have liked you ever since I met you! But I am bound to state that now that I know that you are Mr. Worthing’s ward, I cannot help expressing a wish you were, well, just a little older than you seem to be, and not quite so very alluring in appearance. In fact, if I may speak candidly</p></section>
+<section id="t-2182" data-second="2182"><a href="#t-2182"><time datetime="PT2182S">36:22</time></a> <cite>Cecily</cite><p dir="auto">Pray do! I think that whenever one has anything unpleasant to say, one should always be quite candid.</p></section>
+<section id="t-2188" data-second="2188"><a href="#t-2188"><time datetime="PT2188S">36:28</time></a> <cite>Gwendolen</cite><p dir="auto">Well, to speak with perfect candour, Cecily, I wish that you were fully forty-two, and more than usually plain for your age. Ernest has a strong upright nature. He is the very soul of truth and honour. Disloyalty would be as impossible to him as deception. But even men of the noblest possible moral character are extremely susceptible to the influence of the physical charms of others. Modern, no less than Ancient History, supplies us with many most painful examples of what I refer to. If it were not so, indeed, History would be quite unreadable.</p></section>
+<section id="t-2224" data-second="2224"><a href="#t-2224"><time datetime="PT2224S">37:04</time></a> <cite>Cecily</cite><p dir="auto">I beg your pardon, Gwendolen, did you say Ernest?</p></section>
+<section id="t-2230" data-second="2230"><a href="#t-2230"><time datetime="PT2230S">37:10</time></a> <cite>Gwendolen</cite><p dir="auto">Yes.</p></section>
+<section id="t-2231" data-second="2231"><a href="#t-2231"><time datetime="PT2231S">37:11</time></a> <cite>Cecily</cite><p dir="auto">Oh, but it is not Mr. Ernest Worthing who is my guardian. It is his brother, his elder brother.</p></section>
+<section id="t-2237" data-second="2237"><a href="#t-2237"><time datetime="PT2237S">37:17</time></a> <cite>Gwendolen</cite><p dir="auto">Ernest never mentioned to me that he had a brother.</p></section>
+<section id="t-2240" data-second="2240"><a href="#t-2240"><time datetime="PT2240S">37:20</time></a> <cite>Cecily</cite><p dir="auto">I am sorry to say they have not been on good terms for a long time.</p></section>
+<section id="t-2244" data-second="2244"><a href="#t-2244"><time datetime="PT2244S">37:24</time></a> <cite>Gwendolen</cite><p dir="auto">Ah! that accounts for it. And now that I think of it I have never heard any man mention his brother. The subject seems distasteful to most men. Cecily, you have lifted a load from my mind. I was growing almost anxious. It would have been terrible if any cloud had come across a friendship like ours, would it not? Of course you are quite, quite sure that it is not Mr. Ernest Worthing who is your guardian?</p></section>
+<section id="t-2273" data-second="2273"><a href="#t-2273"><time datetime="PT2273S">37:53</time></a> <cite>Cecily</cite><p dir="auto">Quite sure. In fact, I am going to be his.</p></section>
+<section id="t-2279" data-second="2279"><a href="#t-2279"><time datetime="PT2279S">37:59</time></a> <cite>Gwendolen</cite><p dir="auto">I beg your pardon?</p></section>
+<section id="t-2281" data-second="2281"><a href="#t-2281"><time datetime="PT2281S">38:01</time></a> <cite>Cecily</cite><p dir="auto">Dearest Gwendolen, there is no reason why I should make a secret of it to you. Our little county newspaper is sure to chronicle the fact next week. Mr. Ernest Worthing and I are engaged to be married.</p></section>
+<section id="t-2293" data-second="2293"><a href="#t-2293"><time datetime="PT2293S">38:13</time></a> <cite>Narrator</cite><p dir="auto">Quite politely, rising.</p></section>
+<section id="t-2295" data-second="2295"><a href="#t-2295"><time datetime="PT2295S">38:15</time></a> <cite>Gwendolen</cite><p dir="auto">My darling Cecily, I think there must be some slight error. Mr. Ernest Worthing is engaged to me. The announcement will appear in the Morning Post on Saturday at the latest.</p></section>
+<section id="t-2308" data-second="2308"><a href="#t-2308"><time datetime="PT2308S">38:28</time></a> <cite>Narrator</cite><p dir="auto">Very politely, rising.</p></section>
+<section id="t-2310" data-second="2310"><a href="#t-2310"><time datetime="PT2310S">38:30</time></a> <cite>Cecily</cite><p dir="auto">I am afraid you must be under some misconception. Ernest proposed to me exactly ten minutes ago.</p></section>
+<section id="t-2317" data-second="2317"><a href="#t-2317"><time datetime="PT2317S">38:37</time></a> <cite>Narrator</cite><p dir="auto">Shows diary. Examines diary through her lorgnettte carefully.</p></section>
+<section id="t-2323" data-second="2323"><a href="#t-2323"><time datetime="PT2323S">38:43</time></a> <cite>Gwendolen</cite><p dir="auto">It is certainly very curious, for he asked me to be his wife yesterday afternoon at 5.30. If you would care to verify the incident, pray do so.</p></section>
+<section id="t-2333" data-second="2333"><a href="#t-2333"><time datetime="PT2333S">38:53</time></a> <cite>Narrator</cite><p dir="auto">Produces diary of her own.</p></section>
+<section id="t-2334" data-second="2334"><a href="#t-2334"><time datetime="PT2334S">38:54</time></a> <cite>Gwendolen</cite><p dir="auto">I never travel without my diary. One should always have something sensational to read in the train. I am so sorry, dear Cecily, if it is any disappointment to you, but I am afraid I have the prior claim.</p></section>
+<section id="t-2350" data-second="2350"><a href="#t-2350"><time datetime="PT2350S">39:10</time></a> <cite>Cecily</cite><p dir="auto">It would distress me more than I can tell you, dear Gwendolen, if it caused you any mental or physical anguish, but I feel bound to point out that since Ernest proposed to you he clearly has changed his mind.</p></section>
+<section id="t-2363" data-second="2363"><a href="#t-2363"><time datetime="PT2363S">39:23</time></a> <cite>Gwendolen</cite><p dir="auto">If the poor fellow has been entrapped into any foolish promise I shall consider it my duty to rescue him at once, and with a firm hand.</p></section>
+<section id="t-2372" data-second="2372"><a href="#t-2372"><time datetime="PT2372S">39:32</time></a> <cite>Cecily</cite><p dir="auto">Whatever unfortunate entanglement my dear boy may have got into, I will never reproach him with it after we are married.</p></section>
+<section id="t-2380" data-second="2380"><a href="#t-2380"><time datetime="PT2380S">39:40</time></a> <cite>Gwendolen</cite><p dir="auto">Do you allude to me, Miss Cardew, as an entanglement? You are presumptuous. On an occasion of this kind it becomes more than a moral duty to speak one’s mind. It becomes a pleasure.</p></section>
+<section id="t-2393" data-second="2393"><a href="#t-2393"><time datetime="PT2393S">39:53</time></a> <cite>Cecily</cite><p dir="auto">Do you suggest, Miss Fairfax, that I entrapped Ernest into an engagement? How dare you? This is no time for wearing the shallow mask of manners. When I see a spade I call it a spade.</p></section>
+<section id="t-2406" data-second="2406"><a href="#t-2406"><time datetime="PT2406S">40:06</time></a> <cite>Gwendolen</cite><p dir="auto">I am glad to say that I have never seen a spade. It is obvious that our social spheres have been widely different.</p></section>
+<section id="t-2414" data-second="2414"><a href="#t-2414"><time datetime="PT2414S">40:14</time></a> <cite>Narrator</cite><p dir="auto">Enter Merriman, followed by the footman. He carries a salver, table cloth, and plate stand. Cecily is about to retort. The presence of the servants exercises a restraining influence, under which both girls chafe.</p></section>
+<section id="t-2429" data-second="2429"><a href="#t-2429"><time datetime="PT2429S">40:29</time></a> <cite>Merriman</cite><p dir="auto">Shall I lay tea here as usual, Miss?</p></section>
+<section id="t-2431" data-second="2431"><a href="#t-2431"><time datetime="PT2431S">40:31</time></a> <cite>Cecily</cite><p dir="auto">Yes, as usual.</p></section>
+<section id="t-2433" data-second="2433"><a href="#t-2433"><time datetime="PT2433S">40:33</time></a> <cite>Narrator</cite><p dir="auto">Merriman begins to clear table and lay cloth. A long pause. Cecily and Gwendolen glare at each other.</p></section>
+<section id="t-2441" data-second="2441"><a href="#t-2441"><time datetime="PT2441S">40:41</time></a> <cite>Gwendolen</cite><p dir="auto">Are there many interesting walks in the vicinity, Miss Cardew?</p></section>
+<section id="t-2444" data-second="2444"><a href="#t-2444"><time datetime="PT2444S">40:44</time></a> <cite>Cecily</cite><p dir="auto">Oh! yes! a great many. From the top of one of the hills quite close one can see five counties.</p></section>
+<section id="t-2450" data-second="2450"><a href="#t-2450"><time datetime="PT2450S">40:50</time></a> <cite>Gwendolen</cite><p dir="auto">Five counties! I don’t think I should like that, I hate crowds.</p></section>
+<section id="t-2456" data-second="2456"><a href="#t-2456"><time datetime="PT2456S">40:56</time></a> <cite>Cecily</cite><p dir="auto">I suppose that is why you live in town?</p></section>
+<section id="t-2459" data-second="2459"><a href="#t-2459"><time datetime="PT2459S">40:59</time></a> <cite>Narrator</cite><p dir="auto">Gwendolen bites her lip, and beats her foot nervously with her parasol. Looking round.</p></section>
+<section id="t-2465" data-second="2465"><a href="#t-2465"><time datetime="PT2465S">41:05</time></a> <cite>Gwendolen</cite><p dir="auto">Quite a well-kept garden this is, Miss Cardew.</p></section>
+<section id="t-2468" data-second="2468"><a href="#t-2468"><time datetime="PT2468S">41:08</time></a> <cite>Cecily</cite><p dir="auto">So glad you like it, Miss Fairfax.</p></section>
+<section id="t-2471" data-second="2471"><a href="#t-2471"><time datetime="PT2471S">41:11</time></a> <cite>Gwendolen</cite><p dir="auto">I had no idea there were any flowers in the country.</p></section>
+<section id="t-2475" data-second="2475"><a href="#t-2475"><time datetime="PT2475S">41:15</time></a> <cite>Cecily</cite><p dir="auto">Oh, flowers are as common here, Miss Fairfax, as people are in London.</p></section>
+<section id="t-2479" data-second="2479"><a href="#t-2479"><time datetime="PT2479S">41:19</time></a> <cite>Gwendolen</cite><p dir="auto">Personally I cannot understand how anybody manages to exist in the country, if anybody who is anybody does. The country always bores me to death.</p></section>
+<section id="t-2489" data-second="2489"><a href="#t-2489"><time datetime="PT2489S">41:29</time></a> <cite>Cecily</cite><p dir="auto">Ah! This is what the newspapers call agricultural depression, is it not? I believe the aristocracy are suffering very much from it just at present. It is almost an epidemic amongst them, I have been told. May I offer you some tea, Miss Fairfax?</p></section>
+<section id="t-2505" data-second="2505"><a href="#t-2505"><time datetime="PT2505S">41:45</time></a> <cite>Gwendolen</cite><p dir="auto">Thank you. Detestable girl! But I require tea!</p></section>
+<section id="t-2512" data-second="2512"><a href="#t-2512"><time datetime="PT2512S">41:52</time></a> <cite>Cecily</cite><p dir="auto">Sugar?</p></section>
+<section id="t-2513" data-second="2513"><a href="#t-2513"><time datetime="PT2513S">41:53</time></a> <cite>Gwendolen</cite><p dir="auto">No, thank you. Sugar is not fashionable any more.</p></section>
+<section id="t-2518" data-second="2518"><a href="#t-2518"><time datetime="PT2518S">41:58</time></a> <cite>Narrator</cite><p dir="auto">Cecily looks angrily at her, takes up the tongs and puts four lumps of sugar into the cup.</p></section>
+<section id="t-2524" data-second="2524"><a href="#t-2524"><time datetime="PT2524S">42:04</time></a> <cite>Cecily</cite><p dir="auto">Cake or bread and butter?</p></section>
+<section id="t-2526" data-second="2526"><a href="#t-2526"><time datetime="PT2526S">42:06</time></a> <cite>Gwendolen</cite><p dir="auto">Bread and butter, please. Cake is rarely seen at the best houses nowadays.</p></section>
+<section id="t-2532" data-second="2532"><a href="#t-2532"><time datetime="PT2532S">42:12</time></a> <cite>Narrator</cite><p dir="auto">Cuts a very large slice of cake, and puts it on the tray.</p></section>
+<section id="t-2537" data-second="2537"><a href="#t-2537"><time datetime="PT2537S">42:17</time></a> <cite>Cecily</cite><p dir="auto">Hand that to Miss Fairfax.</p></section>
+<section id="t-2540" data-second="2540"><a href="#t-2540"><time datetime="PT2540S">42:20</time></a> <cite>Narrator</cite><p dir="auto">Merriman does so, and goes out with footman. Gwendolen drinks the tea and makes a grimace. Puts down cup at once, reaches out her hand to the bread and butter, looks at it, and finds it is cake. Rises in indignation.</p></section>
+<section id="t-2555" data-second="2555"><a href="#t-2555"><time datetime="PT2555S">42:35</time></a> <cite>Gwendolen</cite><p dir="auto">You have filled my tea with lumps of sugar, and though I asked most distinctly for bread and butter, you have given me cake. I am known for the gentleness of my disposition, and the extraordinary sweetness of my nature, but I warn you, Miss Cardew, you may go too far.</p></section>
+<section id="t-2573" data-second="2573"><a href="#t-2573"><time datetime="PT2573S">42:53</time></a> <cite>Narrator</cite><p dir="auto">Rising.</p></section>
+<section id="t-2574" data-second="2574"><a href="#t-2574"><time datetime="PT2574S">42:54</time></a> <cite>Cecily</cite><p dir="auto">To save my poor, innocent, trusting boy from the machinations of any other girl there are no lengths to which I would not go.</p></section>
+<section id="t-2582" data-second="2582"><a href="#t-2582"><time datetime="PT2582S">43:02</time></a> <cite>Gwendolen</cite><p dir="auto">From the moment I saw you I distrusted you. I felt that you were false and deceitful. I am never deceived in such matters. My first impressions of people are invariably right.</p></section>
+<section id="t-2594" data-second="2594"><a href="#t-2594"><time datetime="PT2594S">43:14</time></a> <cite>Cecily</cite><p dir="auto">It seems to me, Miss Fairfax, that I am trespassing on your valuable time. No doubt you have many other calls of a similar character to make in the neighbourhood.</p></section>
+<section id="t-2604" data-second="2604"><a href="#t-2604"><time datetime="PT2604S">43:24</time></a> <cite>Narrator</cite><p dir="auto">Enter Jack. Catching sight of him.</p></section>
+<section id="t-2607" data-second="2607"><a href="#t-2607"><time datetime="PT2607S">43:27</time></a> <cite>Gwendolen</cite><p dir="auto">Ernest! My own Ernest!</p></section>
+<section id="t-2610" data-second="2610"><a href="#t-2610"><time datetime="PT2610S">43:30</time></a> <cite>Jack</cite><p dir="auto">Gwendolen! Darling!</p></section>
+<section id="t-2612" data-second="2612"><a href="#t-2612"><time datetime="PT2612S">43:32</time></a> <cite>Narrator</cite><p dir="auto">Offers to kiss her. Draws back.</p></section>
+<section id="t-2615" data-second="2615"><a href="#t-2615"><time datetime="PT2615S">43:35</time></a> <cite>Gwendolen</cite><p dir="auto">A moment! May I ask if you are engaged to be married to this young lady?</p></section>
+<section id="t-2621" data-second="2621"><a href="#t-2621"><time datetime="PT2621S">43:41</time></a> <cite>Narrator</cite><p dir="auto">Points to Cecily.</p></section>
+<section id="t-2622" data-second="2622"><a href="#t-2622"><time datetime="PT2622S">43:42</time></a> <cite>Jack</cite><p dir="auto">To dear little Cecily! Of course not! What could have put such an idea into your pretty little head?</p></section>
+<section id="t-2630" data-second="2630"><a href="#t-2630"><time datetime="PT2630S">43:50</time></a> <cite>Gwendolen</cite><p dir="auto">Thank you. You may!</p></section>
+<section id="t-2632" data-second="2632"><a href="#t-2632"><time datetime="PT2632S">43:52</time></a> <cite>Narrator</cite><p dir="auto">Offers her cheek.</p></section>
+<section id="t-2633" data-second="2633"><a href="#t-2633"><time datetime="PT2633S">43:53</time></a> <cite>Cecily</cite><p dir="auto">I knew there must be some misunderstanding, Miss Fairfax. The gentleman whose arm is at present round your waist is my guardian, Mr. John Worthing.</p></section>
+<section id="t-2644" data-second="2644"><a href="#t-2644"><time datetime="PT2644S">44:04</time></a> <cite>Gwendolen</cite><p dir="auto">I beg your pardon?</p></section>
+<section id="t-2646" data-second="2646"><a href="#t-2646"><time datetime="PT2646S">44:06</time></a> <cite>Cecily</cite><p dir="auto">This is Uncle Jack.</p></section>
+<section id="t-2648" data-second="2648"><a href="#t-2648"><time datetime="PT2648S">44:08</time></a> <cite>Narrator</cite><p dir="auto">Receding.</p></section>
+<section id="t-2649" data-second="2649"><a href="#t-2649"><time datetime="PT2649S">44:09</time></a> <cite>Gwendolen</cite><p dir="auto">Jack! Oh!</p></section>
+<section id="t-2652" data-second="2652"><a href="#t-2652"><time datetime="PT2652S">44:12</time></a> <cite>Narrator</cite><p dir="auto">Enter Algernon.</p></section>
+<section id="t-2654" data-second="2654"><a href="#t-2654"><time datetime="PT2654S">44:14</time></a> <cite>Cecily</cite><p dir="auto">Here is Ernest.</p></section>
+<section id="t-2655" data-second="2655"><a href="#t-2655"><time datetime="PT2655S">44:15</time></a> <cite>Narrator</cite><p dir="auto">Goes straight over to Cecily without noticing any one else.</p></section>
+<section id="t-2659" data-second="2659"><a href="#t-2659"><time datetime="PT2659S">44:19</time></a> <cite>Algernon</cite><p dir="auto">My own love!</p></section>
+<section id="t-2660" data-second="2660"><a href="#t-2660"><time datetime="PT2660S">44:20</time></a> <cite>Narrator</cite><p dir="auto">Offers to kiss her. Drawing back.</p></section>
+<section id="t-2663" data-second="2663"><a href="#t-2663"><time datetime="PT2663S">44:23</time></a> <cite>Cecily</cite><p dir="auto">A moment, Ernest! May I ask you, are you engaged to be married to this young lady?</p></section>
+<section id="t-2669" data-second="2669"><a href="#t-2669"><time datetime="PT2669S">44:29</time></a> <cite>Narrator</cite><p dir="auto">Looking round.</p></section>
+<section id="t-2670" data-second="2670"><a href="#t-2670"><time datetime="PT2670S">44:30</time></a> <cite>Algernon</cite><p dir="auto">To what young lady? Good heavens! Gwendolen!</p></section>
+<section id="t-2674" data-second="2674"><a href="#t-2674"><time datetime="PT2674S">44:34</time></a> <cite>Cecily</cite><p dir="auto">Yes! to good heavens, Gwendolen, I mean to Gwendolen.</p></section>
+<section id="t-2678" data-second="2678"><a href="#t-2678"><time datetime="PT2678S">44:38</time></a> <cite>Algernon</cite><p dir="auto">Of course not! What could have put such an idea into your pretty little head?</p></section>
+<section id="t-2684" data-second="2684"><a href="#t-2684"><time datetime="PT2684S">44:44</time></a> <cite>Cecily</cite><p dir="auto">Thank you.</p></section>
+<section id="t-2684-2" data-second="2684"><a href="#t-2684-2"><time datetime="PT2684S">44:44</time></a> <cite>Narrator</cite><p dir="auto">Presenting her cheek to be kissed.</p></section>
+<section id="t-2686" data-second="2686"><a href="#t-2686"><time datetime="PT2686S">44:46</time></a> <cite>Cecily</cite><p dir="auto">You may.</p></section>
+<section id="t-2687" data-second="2687"><a href="#t-2687"><time datetime="PT2687S">44:47</time></a> <cite>Narrator</cite><p dir="auto">Algernon kisses her.</p></section>
+<section id="t-2689" data-second="2689"><a href="#t-2689"><time datetime="PT2689S">44:49</time></a> <cite>Gwendolen</cite><p dir="auto">I felt there was some slight error, Miss Cardew. The gentleman who is now embracing you is my cousin, Mr. Algernon Moncrieff.</p></section>
+<section id="t-2699" data-second="2699"><a href="#t-2699"><time datetime="PT2699S">44:59</time></a> <cite>Narrator</cite><p dir="auto">Breaking away from Algernon.</p></section>
+<section id="t-2701" data-second="2701"><a href="#t-2701"><time datetime="PT2701S">45:01</time></a> <cite>Cecily</cite><p dir="auto">Algernon Moncrieff! Oh!</p></section>
+<section id="t-2704" data-second="2704"><a href="#t-2704"><time datetime="PT2704S">45:04</time></a> <cite>Narrator</cite><p dir="auto">The two girls move towards each other and put their arms round each other’s waists as if for protection.</p></section>
+<section id="t-2710" data-second="2710"><a href="#t-2710"><time datetime="PT2710S">45:10</time></a> <cite>Cecily</cite><p dir="auto">Are you called Algernon?</p></section>
+<section id="t-2713" data-second="2713"><a href="#t-2713"><time datetime="PT2713S">45:13</time></a> <cite>Algernon</cite><p dir="auto">I cannot deny it.</p></section>
+<section id="t-2714" data-second="2714"><a href="#t-2714"><time datetime="PT2714S">45:14</time></a> <cite>Cecily</cite><p dir="auto">Oh!</p></section>
+<section id="t-2714-2" data-second="2714"><a href="#t-2714-2"><time datetime="PT2714S">45:14</time></a> <cite>Gwendolen</cite><p dir="auto">Is your name really John?</p></section>
+<section id="t-2716" data-second="2716"><a href="#t-2716"><time datetime="PT2716S">45:16</time></a> <cite>Narrator</cite><p dir="auto">Standing rather proudly.</p></section>
+<section id="t-2718" data-second="2718"><a href="#t-2718"><time datetime="PT2718S">45:18</time></a> <cite>Jack</cite><p dir="auto">I could deny it if I liked. I could deny anything if I liked. But my name certainly is John. It has been John for years.</p></section>
+<section id="t-2727" data-second="2727"><a href="#t-2727"><time datetime="PT2727S">45:27</time></a> <cite>Narrator</cite><p dir="auto">To Gwendolen.</p></section>
+<section id="t-2728" data-second="2728"><a href="#t-2728"><time datetime="PT2728S">45:28</time></a> <cite>Cecily</cite><p dir="auto">A gross deception has been practised on both of us.</p></section>
+<section id="t-2732" data-second="2732"><a href="#t-2732"><time datetime="PT2732S">45:32</time></a> <cite>Gwendolen</cite><p dir="auto">My poor wounded Cecily!</p></section>
+<section id="t-2734" data-second="2734"><a href="#t-2734"><time datetime="PT2734S">45:34</time></a> <cite>Cecily</cite><p dir="auto">My sweet wronged Gwendolen!</p></section>
+<section id="t-2737" data-second="2737"><a href="#t-2737"><time datetime="PT2737S">45:37</time></a> <cite>Gwendolen</cite><p dir="auto">You will call me sister, will you not?</p></section>
+<section id="t-2741" data-second="2741"><a href="#t-2741"><time datetime="PT2741S">45:41</time></a> <cite>Narrator</cite><p dir="auto">They embrace. Jack and Algernon groan and walk up and down.</p></section>
+<section id="t-2747" data-second="2747"><a href="#t-2747"><time datetime="PT2747S">45:47</time></a> <cite>Cecily</cite><p dir="auto">There is just one question I would like to be allowed to ask my guardian.</p></section>
+<section id="t-2751" data-second="2751"><a href="#t-2751"><time datetime="PT2751S">45:51</time></a> <cite>Gwendolen</cite><p dir="auto">An admirable idea! Mr. Worthing, there is just one question I would like to be permitted to put to you. Where is your brother Ernest? We are both engaged to be married to your brother Ernest, so it is a matter of some importance to us to know where your brother Ernest is at present.</p></section>
+<section id="t-2772" data-second="2772"><a href="#t-2772"><time datetime="PT2772S">46:12</time></a> <cite>Jack</cite><p dir="auto">Gwendolen, Cecily, it is very painful for me to be forced to speak the truth. It is the first time in my life that I have ever been reduced to such a painful position, and I am really quite inexperienced in doing anything of the kind. However, I will tell you quite frankly that I have no brother Ernest. I have no brother at all. I never had a brother in my life, and I certainly have not the smallest intention of ever having one in the future.</p></section>
+<section id="t-2802" data-second="2802"><a href="#t-2802"><time datetime="PT2802S">46:42</time></a> <cite>Cecily</cite><p dir="auto">No brother at all?</p></section>
+<section id="t-2803" data-second="2803"><a href="#t-2803"><time datetime="PT2803S">46:43</time></a> <cite>Jack</cite><p dir="auto">None!</p></section>
+<section id="t-2804" data-second="2804"><a href="#t-2804"><time datetime="PT2804S">46:44</time></a> <cite>Gwendolen</cite><p dir="auto">Had you never a brother of any kind?</p></section>
+<section id="t-2807" data-second="2807"><a href="#t-2807"><time datetime="PT2807S">46:47</time></a> <cite>Jack</cite><p dir="auto">Never. Not even of any kind.</p></section>
+<section id="t-2809" data-second="2809"><a href="#t-2809"><time datetime="PT2809S">46:49</time></a> <cite>Gwendolen</cite><p dir="auto">I am afraid it is quite clear, Cecily, that neither of us is engaged to be married to any one.</p></section>
+<section id="t-2816" data-second="2816"><a href="#t-2816"><time datetime="PT2816S">46:56</time></a> <cite>Cecily</cite><p dir="auto">It is not a very pleasant position for a young girl suddenly to find herself in. Is it?</p></section>
+<section id="t-2822" data-second="2822"><a href="#t-2822"><time datetime="PT2822S">47:02</time></a> <cite>Gwendolen</cite><p dir="auto">Let us go into the house. They will hardly venture to come after us there.</p></section>
+<section id="t-2827" data-second="2827"><a href="#t-2827"><time datetime="PT2827S">47:07</time></a> <cite>Cecily</cite><p dir="auto">No, men are so cowardly, aren’t they?</p></section>
+<section id="t-2829" data-second="2829"><a href="#t-2829"><time datetime="PT2829S">47:09</time></a> <cite>Narrator</cite><p dir="auto">They retire into the house with scornful looks.</p></section>
+<section id="t-2833" data-second="2833"><a href="#t-2833"><time datetime="PT2833S">47:13</time></a> <cite>Jack</cite><p dir="auto">This ghastly state of things is what you call Bunburying, I suppose?</p></section>
+<section id="t-2837" data-second="2837"><a href="#t-2837"><time datetime="PT2837S">47:17</time></a> <cite>Algernon</cite><p dir="auto">Yes, and a perfectly wonderful Bunbury it is. The most wonderful Bunbury I have ever had in my life.</p></section>
+<section id="t-2845" data-second="2845"><a href="#t-2845"><time datetime="PT2845S">47:25</time></a> <cite>Jack</cite><p dir="auto">Well, you’ve no right whatsoever to Bunbury here.</p></section>
+<section id="t-2848" data-second="2848"><a href="#t-2848"><time datetime="PT2848S">47:28</time></a> <cite>Algernon</cite><p dir="auto">That is absurd. One has a right to Bunbury anywhere one chooses. Every serious Bunburyist knows that.</p></section>
+<section id="t-2856" data-second="2856"><a href="#t-2856"><time datetime="PT2856S">47:36</time></a> <cite>Jack</cite><p dir="auto">Serious Bunburyist! Good heavens!</p></section>
+<section id="t-2858" data-second="2858"><a href="#t-2858"><time datetime="PT2858S">47:38</time></a> <cite>Algernon</cite><p dir="auto">Well, one must be serious about something, if one wants to have any amusement in life. I happen to be serious about Bunburying. What on earth you are serious about I haven’t got the remotest idea. About everything, I should fancy. You have such an absolutely trivial nature.</p></section>
+<section id="t-2876" data-second="2876"><a href="#t-2876"><time datetime="PT2876S">47:56</time></a> <cite>Jack</cite><p dir="auto">Well, the only small satisfaction I have in the whole of this wretched business is that your friend Bunbury is quite exploded. You won’t be able to run down to the country quite so often as you used to do, dear Algy. And a very good thing too.</p></section>
+<section id="t-2892" data-second="2892"><a href="#t-2892"><time datetime="PT2892S">48:12</time></a> <cite>Algernon</cite><p dir="auto">Your brother is a little off colour, isn’t he, dear Jack? You won’t be able to disappear to London quite so frequently as your wicked custom was. And not a bad thing either.</p></section>
+<section id="t-2902" data-second="2902"><a href="#t-2902"><time datetime="PT2902S">48:22</time></a> <cite>Jack</cite><p dir="auto">As for your conduct towards Miss Cardew, I must say that your taking in a sweet, simple, innocent girl like that is quite inexcusable. To say nothing of the fact that she is my ward.</p></section>
+<section id="t-2913" data-second="2913"><a href="#t-2913"><time datetime="PT2913S">48:33</time></a> <cite>Algernon</cite><p dir="auto">I can see no possible defence at all for your deceiving a brilliant, clever, thoroughly experienced young lady like Miss Fairfax. To say nothing of the fact that she is my cousin.</p></section>
+<section id="t-2924" data-second="2924"><a href="#t-2924"><time datetime="PT2924S">48:44</time></a> <cite>Jack</cite><p dir="auto">I wanted to be engaged to Gwendolen, that is all. I love her.</p></section>
+<section id="t-2928" data-second="2928"><a href="#t-2928"><time datetime="PT2928S">48:48</time></a> <cite>Algernon</cite><p dir="auto">Well, I simply wanted to be engaged to Cecily. I adore her.</p></section>
+<section id="t-2934" data-second="2934"><a href="#t-2934"><time datetime="PT2934S">48:54</time></a> <cite>Jack</cite><p dir="auto">There is certainly no chance of your marrying Miss Cardew.</p></section>
+<section id="t-2937" data-second="2937"><a href="#t-2937"><time datetime="PT2937S">48:57</time></a> <cite>Algernon</cite><p dir="auto">I don’t think there is much likelihood, Jack, of you and Miss Fairfax being united.</p></section>
+<section id="t-2942" data-second="2942"><a href="#t-2942"><time datetime="PT2942S">49:02</time></a> <cite>Jack</cite><p dir="auto">Well, that is no business of yours.</p></section>
+<section id="t-2944" data-second="2944"><a href="#t-2944"><time datetime="PT2944S">49:04</time></a> <cite>Algernon</cite><p dir="auto">If it was my business, I wouldn’t talk about it.</p></section>
+<section id="t-2948" data-second="2948"><a href="#t-2948"><time datetime="PT2948S">49:08</time></a> <cite>Narrator</cite><p dir="auto">Begins to eat muffins.</p></section>
+<section id="t-2949" data-second="2949"><a href="#t-2949"><time datetime="PT2949S">49:09</time></a> <cite>Algernon</cite><p dir="auto">It is very vulgar to talk about one’s business. Only people like stock-brokers do that, and then merely at dinner parties.</p></section>
+<section id="t-2958" data-second="2958"><a href="#t-2958"><time datetime="PT2958S">49:18</time></a> <cite>Jack</cite><p dir="auto">How can you sit there, calmly eating muffins when we are in this horrible trouble, I can’t make out. You seem to me to be perfectly heartless.</p></section>
+<section id="t-2966" data-second="2966"><a href="#t-2966"><time datetime="PT2966S">49:26</time></a> <cite>Algernon</cite><p dir="auto">Well, I can’t eat muffins in an agitated manner. The butter would probably get on my cuffs. One should always eat muffins quite calmly. It is the only way to eat them.</p></section>
+<section id="t-2975" data-second="2975"><a href="#t-2975"><time datetime="PT2975S">49:35</time></a> <cite>Jack</cite><p dir="auto">I say it’s perfectly heartless your eating muffins at all, under the circumstances.</p></section>
+<section id="t-2980" data-second="2980"><a href="#t-2980"><time datetime="PT2980S">49:40</time></a> <cite>Algernon</cite><p dir="auto">When I am in trouble, eating is the only thing that consoles me. Indeed, when I am in really great trouble, as any one who knows me intimately will tell you, I refuse everything except food and drink. At the present moment I am eating muffins because I am unhappy. Besides, I am particularly fond of muffins.</p></section>
+<section id="t-3004" data-second="3004"><a href="#t-3004"><time datetime="PT3004S">50:04</time></a> <cite>Jack</cite><p dir="auto">Well, that is no reason why you should eat them all in that greedy way.</p></section>
+<section id="t-3007" data-second="3007"><a href="#t-3007"><time datetime="PT3007S">50:07</time></a> <cite>Narrator</cite><p dir="auto">Takes muffins from Algernon. Offering tea-cake.</p></section>
+<section id="t-3012" data-second="3012"><a href="#t-3012"><time datetime="PT3012S">50:12</time></a> <cite>Algernon</cite><p dir="auto">I wish you would have tea-cake instead. I don’t like tea-cake.</p></section>
+<section id="t-3016" data-second="3016"><a href="#t-3016"><time datetime="PT3016S">50:16</time></a> <cite>Jack</cite><p dir="auto">Good heavens! I suppose a man may eat his own muffins in his own garden.</p></section>
+<section id="t-3021" data-second="3021"><a href="#t-3021"><time datetime="PT3021S">50:21</time></a> <cite>Algernon</cite><p dir="auto">But you have just said it was perfectly heartless to eat muffins.</p></section>
+<section id="t-3024" data-second="3024"><a href="#t-3024"><time datetime="PT3024S">50:24</time></a> <cite>Jack</cite><p dir="auto">I said it was perfectly heartless of you, under the circumstances. That is a very different thing.</p></section>
+<section id="t-3030" data-second="3030"><a href="#t-3030"><time datetime="PT3030S">50:30</time></a> <cite>Algernon</cite><p dir="auto">That may be. But the muffins are the same.</p></section>
+<section id="t-3034" data-second="3034"><a href="#t-3034"><time datetime="PT3034S">50:34</time></a> <cite>Narrator</cite><p dir="auto">He seizes the muffin-dish from Jack.</p></section>
+<section id="t-3037" data-second="3037"><a href="#t-3037"><time datetime="PT3037S">50:37</time></a> <cite>Jack</cite><p dir="auto">Algy, I wish to goodness you would go.</p></section>
+<section id="t-3039" data-second="3039"><a href="#t-3039"><time datetime="PT3039S">50:39</time></a> <cite>Algernon</cite><p dir="auto">You can’t possibly ask me to go without having some dinner. It’s absurd. I never go without my dinner. No one ever does, except vegetarians and people like that. Besides I have just made arrangements with Dr. Chasuble to be christened at a quarter to six under the name of Ernest.</p></section>
+<section id="t-3056" data-second="3056"><a href="#t-3056"><time datetime="PT3056S">50:56</time></a> <cite>Jack</cite><p dir="auto">My dear fellow, the sooner you give up that nonsense the better. I made arrangements this morning with Dr. Chasuble to be christened myself at 5.30, and I naturally will take the name of Ernest. Gwendolen would wish it. We can’t both be christened Ernest. It’s absurd. Besides, I have a perfect right to be christened if I like. There is no evidence at all that I have ever been christened by anybody. I should think it extremely probable I never was, and so does Dr. Chasuble. It is entirely different in your case. You have been christened already.</p></section>
+<section id="t-3090" data-second="3090"><a href="#t-3090"><time datetime="PT3090S">51:30</time></a> <cite>Algernon</cite><p dir="auto">Yes, but I have not been christened for years.</p></section>
+<section id="t-3093" data-second="3093"><a href="#t-3093"><time datetime="PT3093S">51:33</time></a> <cite>Jack</cite><p dir="auto">Yes, but you have been christened. That is the important thing.</p></section>
+<section id="t-3097" data-second="3097"><a href="#t-3097"><time datetime="PT3097S">51:37</time></a> <cite>Algernon</cite><p dir="auto">Quite so. So I know my constitution can stand it. If you are not quite sure about your ever having been christened, I must say I think it rather dangerous your venturing on it now. It might make you very unwell. You can hardly have forgotten that some one very closely connected with you was very nearly carried off this week in Paris by a severe chill.</p></section>
+<section id="t-3119" data-second="3119"><a href="#t-3119"><time datetime="PT3119S">51:59</time></a> <cite>Jack</cite><p dir="auto">Yes, but you said yourself that a severe chill was not hereditary.</p></section>
+<section id="t-3124" data-second="3124"><a href="#t-3124"><time datetime="PT3124S">52:04</time></a> <cite>Algernon</cite><p dir="auto">It usen’t to be, I know, but I daresay it is now. Science is always making wonderful improvements in things.</p></section>
+<section id="t-3130" data-second="3130"><a href="#t-3130"><time datetime="PT3130S">52:10</time></a> <cite>Narrator</cite><p dir="auto">Picking up the muffin-dish.</p></section>
+<section id="t-3132" data-second="3132"><a href="#t-3132"><time datetime="PT3132S">52:12</time></a> <cite>Jack</cite><p dir="auto">Oh, that is nonsense, you are always talking nonsense.</p></section>
+<section id="t-3135" data-second="3135"><a href="#t-3135"><time datetime="PT3135S">52:15</time></a> <cite>Algernon</cite><p dir="auto">Jack, you are at the muffins again! I wish you wouldn’t. There are only two left.</p></section>
+<section id="t-3141" data-second="3141"><a href="#t-3141"><time datetime="PT3141S">52:21</time></a> <cite>Narrator</cite><p dir="auto">Takes them.</p></section>
+<section id="t-3142" data-second="3142"><a href="#t-3142"><time datetime="PT3142S">52:22</time></a> <cite>Algernon</cite><p dir="auto">I told you I was particularly fond of muffins.</p></section>
+<section id="t-3145" data-second="3145"><a href="#t-3145"><time datetime="PT3145S">52:25</time></a> <cite>Jack</cite><p dir="auto">But I hate tea-cake.</p></section>
+<section id="t-3146" data-second="3146"><a href="#t-3146"><time datetime="PT3146S">52:26</time></a> <cite>Algernon</cite><p dir="auto">Why on earth then do you allow tea-cake to be served up for your guests? What ideas you have of hospitality!</p></section>
+<section id="t-3154" data-second="3154"><a href="#t-3154"><time datetime="PT3154S">52:34</time></a> <cite>Jack</cite><p dir="auto">Algernon! I have already told you to go. I don’t want you here. Why don’t you go!</p></section>
+<section id="t-3159" data-second="3159"><a href="#t-3159"><time datetime="PT3159S">52:39</time></a> <cite>Algernon</cite><p dir="auto">I haven’t quite finished my tea yet! and there is still one muffin left.</p></section>
+<section id="t-3164" data-second="3164"><a href="#t-3164"><time datetime="PT3164S">52:44</time></a> <cite>Narrator</cite><p dir="auto">Jack groans, and sinks into a chair. Algernon still continues eating. End of Act two.</p></section>
+</main>
+<footer><a href="#how">Publish your own transcript with Suprsonic</a></footer>
+<script>
+const player = document.querySelector("audio");
+const bar = document.querySelector(".player");
+const tools = document.querySelector(".tools");
+const search = tools.querySelector("input");
+const clear = document.getElementById("clear");
+const hint = document.getElementById("hint");
+const count = document.getElementById("count");
+const how = document.getElementById("how");
+const rows = Array.from(document.querySelectorAll("main section"));
+const words = rows.map(row => row.textContent.toLowerCase());
+let current, pending = null, chosen = null;
+tools.hidden = false;
+if (how) how.hidden = true;
+function offset() {
+  const sticky = getComputedStyle(bar).position === "sticky";
+  document.body.style.setProperty("--offset", (sticky ? bar.offsetHeight + 8 : 8) + "px");
+}
+new ResizeObserver(offset).observe(bar);
+offset();
+function filter() {
+  const q = search.value.trim().toLowerCase();
+  let n = 0;
+  rows.forEach((row,i) => {
+    row.hidden = !words[i].includes(q);
+    if (!row.hidden) n++;
+  });
+  clear.hidden = !search.value;
+  count.textContent = n + " of 527";
+  if (how && q) how.hidden = true;
+}
+search.addEventListener("input", () => { filter(); offset(); document.querySelector("main").scrollIntoView(); });
+clear.onclick = () => { search.value = ""; filter(); search.focus(); (current || rows[0]).scrollIntoView(); };
+filter();
+function mark(row) {
+  if (current === row) return;
+  if (current) current.removeAttribute("aria-current");
+  current = row;
+  if (row) row.setAttribute("aria-current","true");
+}
+function seek() {
+  if (pending === null || !player.readyState) return;
+  player.currentTime = pending;
+  pending = null;
+}
+player.addEventListener("loadedmetadata", seek);
+player.addEventListener("timeupdate", () => {
+  if (pending !== null || player.paused) return;
+  if (chosen && player.currentTime >= Number(chosen.dataset.second) &&
+      player.currentTime < Number(chosen.dataset.second) + 1) return;
+  chosen = null;
+  let last;
+  for (const row of rows) {
+    if (Number(row.dataset.second) > player.currentTime) break;
+    last = row;
+  }
+  mark(last);
+});
+function openLink(play) {
+  const target = document.getElementById(location.hash.slice(1));
+  if (how) how.hidden = target !== how;
+  if (target === how && how) {
+    how.scrollIntoView();
+    return;
+  }
+  if (!target || !target.matches("main section")) return;
+  if (target.hidden) { search.value = ""; filter(); offset(); }
+  mark(target);
+  chosen = target;
+  pending = Number(target.dataset.second);
+  seek();
+  target.scrollIntoView();
+  if (play) player.play().catch(() => { if (!player.error) hint.textContent = "Press play to hear this line."; });
+}
+document.addEventListener("click", ev => {
+  const link = ev.target.closest("a");
+  if (!link || !link.getAttribute("href").startsWith("#") || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+  ev.preventDefault();
+  if (location.hash !== link.hash) history.pushState(null, "", link.hash);
+  openLink(true);
+});
+window.addEventListener("hashchange", () => openLink(false));
+hint.textContent = "Play from a time or copy its link to share that passage.";
+function unavailable() { hint.textContent = "The audio host could not play this file. You can still read and search the transcript."; }
+player.addEventListener("error", unavailable);
+if (player.error) unavailable();
+openLink(false);
+</script>
+</body>
+</html>

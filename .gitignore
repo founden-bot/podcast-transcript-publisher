@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.env*
+/*.json
+!/example.json
+/*.html
+!/demo-notes.html
+!/reader.html
+outputs/

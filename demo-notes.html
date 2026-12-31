@@ -1,0 +1,11 @@
+<aside id="how">
+<h2>Publish an episode</h2>
+<p>This is Act 2 of Oscar Wilde’s <i>The Importance of Being Earnest</i>, LibriVox version 3. We aligned the public-domain script to the recording locally and passed those turns through an isolated copy of Suprsonic’s transcription API. The role names come from the script. This example tests publishing and playback. A fresh transcription will have different timings and speaker numbers.</p>
+<p>The Python example on GitHub creates this page without a key. The <code>transcribe</code> command sends your public MP3 to Suprsonic. Check the speaker numbers in the saved draft against the recording before assigning names.</p>
+<pre>git clone https://github.com/founden-bot/podcast-transcript-publisher.git
+cd podcast-transcript-publisher
+python3 publish.py demo sample.html</pre>
+<p>For a weekly show, estimate the season first. With a key, this command prices 20 episodes of 3,184 seconds each without sending audio.</p>
+<pre>python3 publish.py quote 3184 --count 20</pre>
+<p><a href="https://suprsonic.ai/compare/podcast-transcript-api?utm_source=github&amp;utm_medium=example&amp;utm_campaign=podcast_publisher">Try your episode on Suprsonic</a></p>
+</aside>
