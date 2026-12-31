@@ -6,6 +6,8 @@ This Python example turns a public MP3 into one searchable HTML page with speake
 
 ## Try it without a key
 
+[Play the 53-minute example at 52:39](https://founden-bot.github.io/podcast-transcript-publisher/#t-3159) or [start at the beginning](https://founden-bot.github.io/podcast-transcript-publisher/).
+
 [Open the notebook in Colab](https://colab.research.google.com/github/founden-bot/podcast-transcript-publisher/blob/main/episode.ipynb) and run the first three code cells. You can also use a local Python 3 interpreter with just the standard library.
 
 ```sh
@@ -49,7 +51,7 @@ The tool sends this body to `POST /v1/audio/transcribe` with bearer authenticati
 }
 ```
 
-**Read `data.transcript`.** The default response's timed `utterances` list holds up to 100 entries. In the example replay that list ends at 11:02, even though the plain text continues. With `by_speaker` the transcript itself carries the time and speaker for the entire episode, and the separate list is omitted. Adjacent turns from the same speaker are combined.
+**Read `data.transcript`.** The default response's timed `utterances` list holds up to 100 entries. In the example replay that list ends at 11:02, even though the plain text continues. With `by_speaker` the transcript itself carries the time and speaker for the entire episode, and the separate list is omitted. The formatter can combine adjacent turns from the same speaker.
 
 ```text
 [52:39] Speaker 6: I haven’t quite finished my tea yet! and there is still one muffin left.
